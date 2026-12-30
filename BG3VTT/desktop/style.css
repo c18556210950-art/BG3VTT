@@ -1,0 +1,19 @@
+body{margin:0;background:#101114;font-family:system-ui,sans-serif}
+#bg3vtt-root{background:radial-gradient(ellipse at 50% 24%,#342719 0%,#19191d 50%,#101114 100%)}
+#bg3vtt-root #bg3vtt-rooms{width:min(560px,calc(100vw - 32px));padding:26px}
+#bg3vtt-rooms [hidden]{display:none!important}
+#bg3vtt-rooms li{display:grid;grid-template-columns:minmax(0,1fr) auto auto}
+#bg3vtt-rooms li button{grid-column:3}
+#bg3vtt-rooms .desktop-backups{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;padding-top:12px;border-top:1px solid #3c352d}
+#bg3vtt-rooms .desktop-backups button{border-color:#4d463e;background:#222227;color:#ddd0be}
+#bg3vtt-rooms footer{flex-wrap:wrap;justify-content:flex-start}
+#bg3vtt-rooms .desktop-online{display:grid;gap:10px;margin-top:14px;padding-top:12px;border-top:1px solid #3c352d}
+#bg3vtt-rooms .desktop-online h3{margin:0;color:#f5d399;font-size:14px}
+#bg3vtt-rooms .host-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+#bg3vtt-rooms .desktop-online :is(input,select){padding:6px 8px;border:1px solid #57483a;border-radius:5px;background:#111217;color:#ebdfca;font:inherit}
+#bg3vtt-rooms [data-port]{width:80px}
+#bg3vtt-rooms [data-link]{min-width:150px;flex:1}
+#bg3vtt-rooms [data-invite]{display:grid;gap:8px}
+#bg3vtt-rooms [data-online-status]{color:#c2b5a3}
+
+#bg3vtt-root{background:radial-gradient(ellipse,#0c152385,#05080ee6),url("../public/ui/IllithidAbstract_BG.png") center/cover}
