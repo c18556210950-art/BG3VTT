@@ -1,0 +1,32 @@
+body.bg3vtt-active > :not(#bg3vtt-root),body.bg3vtt-active > :not(#bg3vtt-root) *{visibility:hidden!important;pointer-events:none!important}
+body.bg3vtt-active dialog:not(#bg3vtt-root)::backdrop{background:transparent!important}
+#bg3vtt-root{position:fixed;inset:0;background:#0d1118;z-index:2147483647;display:none;pointer-events:auto}
+body.bg3vtt-active #bg3vtt-root{display:block}
+#bg3vtt-root iframe{display:block;position:absolute;inset:0;width:100%;height:100%;border:none;background:#10151c}
+#bg3vtt-root iframe[hidden],#bg3vtt-root div[hidden]{display:none!important}
+#bg3vtt-status{position:absolute;inset:0;display:grid;place-items:center;background:#0d1118ec;font:16px system-ui;color:#ecc88d;text-align:center;white-space:pre-line}
+#bg3vtt-note{position:absolute;bottom:8px;left:8px;background:#15171df5;color:#ebc480;border:1px solid #745836;border-radius:8px;padding:9px 16px;pointer-events:none;font:14px system-ui}
+
+body.bg3vtt-active #bg3vtt-root #bg3vtt-rooms::backdrop{background:#08090cb8!important}
+#bg3vtt-root #bg3vtt-room-trigger,#bg3vtt-rooms button{width:auto;height:auto;margin:0;padding:7px 14px;border:1px solid #735633;border-radius:5px;background:#25201c;color:#efd4a6;font:600 13px system-ui;line-height:1.4;cursor:pointer;box-shadow:none}
+#bg3vtt-root #bg3vtt-room-trigger{position:absolute;top:12px;left:14px}
+#bg3vtt-root #bg3vtt-room-trigger:hover,#bg3vtt-rooms button:hover:not(:disabled){background:#393025;border-color:#d29d58}
+#bg3vtt-rooms button:focus-visible,#bg3vtt-root #bg3vtt-room-trigger:focus-visible{outline:2px solid #ebc480;outline-offset:2px}
+#bg3vtt-rooms button:disabled{opacity:.5;cursor:default}
+#bg3vtt-root #bg3vtt-rooms{position:fixed;inset:0;width:min(540px,calc(100vw - 32px));max-height:calc(100dvh - 32px);margin:auto;padding:22px;overflow:auto;box-sizing:border-box;border:1px solid #8c6944;border-radius:10px;background:#18191e;color:#ebdfca;font:14px/1.5 system-ui;box-shadow:0 18px 70px #000b;color-scheme:dark}
+#bg3vtt-rooms header,#bg3vtt-rooms li,#bg3vtt-rooms footer{display:flex;align-items:center;justify-content:space-between;gap:12px}
+#bg3vtt-rooms h2{margin:0;padding:0;border:0;color:#f5d399;font:600 22px system-ui}
+#bg3vtt-rooms ul{display:grid;gap:8px;margin:18px 0;padding:0;list-style:none}
+#bg3vtt-rooms li{padding:10px 12px;border:1px solid #3c352d;border-radius:6px;background:#212126}
+#bg3vtt-rooms li[aria-current]{border-color:#927047;background:#2c251f}
+#bg3vtt-rooms li div{min-width:0;overflow-wrap:anywhere}
+#bg3vtt-rooms li small{display:block}
+#bg3vtt-rooms small{color:#c2b5a3;font-size:12px}
+#bg3vtt-rooms li span,#bg3vtt-rooms button{flex:none}
+#bg3vtt-rooms li span,#bg3vtt-rooms [role=status]{color:#f0c782}
+#bg3vtt-rooms [role=status]{margin:12px 0 0;overflow-wrap:anywhere}
+
+#bg3vtt-root #bg3vtt-rooms{background:linear-gradient(145deg,#182330e8,#090c12f7),url("./public/ui/Background_FaintBrain.png") center/cover;border:3px double #b39261;border-radius:5px}
+#bg3vtt-root #bg3vtt-rooms-title{color:#f1ce91;font-family:Georgia,SimSun,serif;letter-spacing:.15em}
+#bg3vtt-rooms li{border-color:#746044;background:#080e1688}
+#bg3vtt-root #bg3vtt-room-trigger,#bg3vtt-rooms button{background:linear-gradient(#293343,#111620);border-color:#937349;color:#f3d69e}
