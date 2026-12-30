@@ -1,0 +1,171 @@
+#sheet:has(.folio){align-items:flex-start;justify-content:center;padding:4vh 0 1vh 8vw;overflow:visible}
+#sheet .folio{--s:clamp(29px,min(2.38vw,4.65vh),62px);--ink:#d7ae7e;--trim:#6b492b;--paper:radial-gradient(ellipse at 42% 15%,#62463366,transparent 65%),linear-gradient(#342821c9,#170f0af5),url(ui/spellbook_bg_small.png) center/cover;width:min(65vw,calc(82vh * 1.48));height:100%;max-width:none;max-height:none;display:flex;flex-direction:column;padding:0 .6em .65em;overflow:visible;background:#020202;border:2px solid #684326;border-radius:16px;box-shadow:0 0 0 3px #080604,0 8px 44px #0009;color:#e4d0b7;font:clamp(12px,.91vw,23px)/1.4 Georgia,SimSun,serif}
+.folio :is(button,input){font:inherit;color:var(--ink);background:none;border:none;border-radius:0;box-shadow:none}
+.folio button:hover:enabled,.folio button:focus-visible{color:#fff5d9;filter:brightness(1.3);box-shadow:inset 0 0 7px #dbb16d56}
+#sheet .folio .close{right:.45em;top:.35em;border:2px solid var(--trim);background:#0b0706;border-radius:50%;width:1.5em;height:1.5em;line-height:1;padding:0;z-index:3}
+.folioHead{position:relative;flex:none;height:3.18em;display:flex;align-items:start;justify-content:center}
+.folioHead nav{margin:0;position:absolute;top:-1.6em;width:86%;height:4em;background:url(ui/header_charactersheet_faded_4.png) center/100% 100% no-repeat;pointer-events:none}
+.folioHead nav button{pointer-events:auto;min-width:0;width:3.12em;height:3.12em;border-radius:50%;background:url(ui/btn_small_default_d.png) center/100%;padding:.75em}
+.folioHead nav button.active{background-image:url(ui/btn_sheet_d.png)}
+.folioHead nav .icon{width:100%;height:100%;border:none}
+.currency{display:flex;align-items:center;gap:.75em;position:absolute;right:2em;top:.4em;color:var(--ink)}
+.currency span,.heroTitle span{display:flex;align-items:center;gap:.2em}
+.currency .icon,.heroTitle .icon{width:1.15em;height:1.15em}
+.folioColumns{min-height:0;flex:1;display:flex;gap:1vw}
+.folioColumn{display:flex;flex-direction:column;flex:1;min-width:0;position:relative}
+.heroTitle{position:absolute;left:0;top:-3em}
+.heroTitle button{font-size:1.2em;color:#fff1dc;padding:.35em}
+.folioContent{flex:1;min-height:0;display:grid;grid-template-columns:32% 34% 34%}
+.overview,.spellBook,.bagSide,.inventory,.equipment{display:flex;flex-direction:column;min-height:0;min-width:0}
+.subtabs{display:flex;align-items:stretch;justify-content:center;height:2.55em;flex:none}
+.subtabs button{display:grid;place-items:center;min-width:27%;padding:.45em .65em;background:url(ui/tab_body_inactive_d.png) center/100% 100%;color:#e5d5be}
+.subtabs button.active{background-image:url(ui/tab_body_active_d.png);color:#fff6dc}
+.subtabs .icon{width:1.4em;height:1.4em}
+.scroll{overflow:auto;scrollbar-width:thin;scrollbar-color:#ae8050 #120e0a;overscroll-behavior:contain}
+.paper{background:var(--paper);border:2px solid #563f2c;border-radius:10px;flex:1;padding:.7em;color:#d6b187}
+#sheet .folio h3{font-size:1em;letter-spacing:1px;color:#ebd4b1;margin:.6em auto}
+.folio h3:before,.folio h3:after{content:"";display:inline-block;width:17%;height:.65em;margin-inline:.6em;background:url(ui/decor_divider.png) center/contain no-repeat}
+.folio h3:after{transform:scaleX(-1)}
+.job{height:6em}
+.numbers,.saves{display:grid;grid-template-columns:repeat(6,1fr)}
+.numbers b{display:block;color:#fff2da;font-size:1.18em;font-weight:400}
+.conditionsList,.featureLine{text-align:left}
+.featureLine,.conditionsList .effect{display:flex;align-items:center;gap:.6em;padding:.24em;font-size:1em;color:#c5996e}
+.featureLine img,.conditionsList .effect img{height:1.45em;width:1.45em}
+.dataRow,.checkSet button{display:flex;align-items:center;text-align:right;justify-content:space-between;gap:.45em;padding:.22em .4em;color:#eee1cd}
+.dataRow span,.checkSet button{color:#ce9b6b}
+.checkSet{border:1px solid #775941;border-radius:6px;padding:.25em;margin:.22em 0;background:#0e0b093a}
+.checkSet button{width:100%;text-align:left}
+.checkSet button:hover{background:#dbba9133}
+.checkSet button b{margin-left:auto;color:#eee2d0;font-weight:normal}
+.checkSet .icon{width:1.3em;height:1.3em}
+.saves button{padding:.35em 0;border:1px solid #654932;background:#100b09}
+.experience{display:flex;gap:.45em;justify-content:center;align-items:center;color:#b88857;margin-top:-1.1em;height:2.2em}
+.experience span{width:49%}
+.folio meter{display:inline-block;vertical-align:middle;width:100%;height:1.3em;accent-color:#c19d56}
+.folio meter::-webkit-meter-bar{background:#0e1516;border:2px solid #5b4027}
+.folio meter::-webkit-meter-optimum-value{background:linear-gradient(#cda353,#755021)}
+.dress{flex:1;display:flex;justify-content:space-between;position:relative;min-height:0;padding:.8em .6em 0}
+.gearCol{display:flex;flex-direction:column;align-items:center;gap:2px;z-index:1}
+.gearCol>:last-child{margin-top:auto}
+.pose{position:absolute;inset:3% 6% -8%;display:grid;place-items:center}
+.pose>.icon{object-fit:cover;object-position:center;mask-image:radial-gradient(ellipse 60% 60%,black 38%,transparent 86%)}
+.pose canvas{width:100%;height:100%;object-fit:contain}
+.folio .slot,.folio button.slot{position:relative;display:inline-grid;padding:0;width:var(--s);height:var(--s);place-items:center;background:#100b0d url(ui/invSlot.png) center/cover;border:1px solid #352821;border-radius:0;box-shadow:none;vertical-align:top}
+.gearCol>.slot{min-height:0;flex-shrink:1;aspect-ratio:1}
+.folio .slot img{width:100%;height:100%;max-height:var(--s)}
+.folio .slot.equipped{border-color:#83633a}
+.folio .empty img{opacity:.67}
+.folio .slot:hover:enabled{border-color:#eccc8a;box-shadow:inset 0 0 9px #e7d6b988}
+.handStats,.weaponLine>div{display:flex;justify-content:space-between;align-items:end}
+.handStats{position:relative;padding:0 .45em;color:var(--ink);text-shadow:0 1px 3px black;font-size:.92em}
+.handStats .weaponLine span{color:#f6e5d3}
+.acBadge{background:#211912;border:2px solid #7a5434;border-radius:3px 3px 45% 45%;width:3em;margin:0 auto .35em;padding:.5em .1em;color:#efdfcc}
+.bagQuery{display:flex;gap:6px;align-items:center;padding:.2em .1em;height:2.55em}
+.bagQuery button,.bagQuery input{border:2px solid var(--trim);border-radius:2em;padding:.18em .65em;height:100%}
+.bagQuery input{min-width:0;flex:1}
+.inventory{flex:1}
+.packGrid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));grid-auto-rows:max-content;flex:1;background:#080607;align-content:start}
+.folio .packGrid .slot{width:100%;height:auto;aspect-ratio:1;border:1px solid #1d1714}
+.folio .slot em,.folio .rank{position:absolute;right:0;bottom:0;color:#fff5d9;font:1em Georgia;text-shadow:1px 1px 2px black,-1px -1px 2px black;background:none}
+.load{display:flex;align-items:center;gap:.5em;white-space:nowrap;padding:.5em 0}
+.load.over{color:#ff3644}
+.book .folioContent{display:flex;justify-content:center}
+.spellBook{width:82%}
+.spellBook .paper{padding:1em;border-radius:0}
+.bookBody{display:flex;gap:1.1em;justify-content:center}
+.bookBadge{flex:none;width:4.6em;height:7em;padding-top:.4em;background:url(ui/spellbook_classFrame.png) center/100% 100%}
+.bookBadge img{height:4.5em}
+.bookList{flex:1;min-width:0}
+.spellMeta{border:1px solid #a8885a80;padding:.3em .4em;margin-bottom:.5em;background:#120e0c77}
+.spellRow{display:flex;align-items:center;gap:.3em;padding:.36em .35em;text-align:left}
+.spellRow:nth-child(even){background:#07040327}
+.spellRow>span{flex:none;width:4.5em;text-align:center;color:#f3d8a6}
+.spellRow>span img{width:1.65em;height:1.65em;margin:auto}
+.spellRow>div{display:flex;flex-wrap:wrap;gap:2px}
+.folio .spellRow .slot{--s:clamp(24px,min(1.95vw,3.95vh),52px);border-color:#574430;background:radial-gradient(#352928,#0a090a)}
+.folio .spellRow .feat{border-radius:50%}
+.folio .spellRow .prepared{border-color:#ead491}
+.preparedStrip{background:linear-gradient(120deg,#977756,#dfd2ba,#b19976)!important;border:4px double #785f45;border-radius:4px;margin:.3em 0}
+.folio .preparedStrip i.slot{border:1px dashed #6d5d4396;background:#c4aa8366}
+.reactionRows{width:min(98%,33em)}
+.reactRow{display:flex;align-items:center;justify-content:space-between;background:#17100980;border:1px solid #785b40;border-radius:6px;margin:3px auto}
+.reactRow button{display:flex;align-items:center;gap:.45em;padding:.35em .55em}
+.reactRow img{width:2.2em;height:2.2em}
+#sheet.party{padding:0 6vw;background:#05030290}
+#sheet.party .folio{width:100%;--s:clamp(24px,min(2.28vw,4vh),60px);background:none;box-shadow:none;border:none;padding:0;font-size:clamp(11px,.84vw,22px)}
+.party .folioHead{height:4.2em;align-items:center}
+.party .folioHead nav{top:0;background:none;width:48%;height:100%}
+.party .folioHead nav button{width:32%;height:2.5em;display:flex;padding:.2em 1em;gap:.45em;background:url(ui/btn_pil_d.png) center/100% 100%;border-radius:0}
+.party .folioHead nav button.active{background-image:url(ui/btn_pil_active_d.png)}
+.party .folioHead nav img{width:1.55em}
+.party .currency,.party .bagQuery{position:absolute;top:.9em}
+.party .bagQuery{left:0;width:20%}
+#sheet.party .close{top:1em}
+.party .folioColumn{background:#050403;border:2px solid #634628;border-radius:12px;box-shadow:0 0 0 3px #080604;padding:.35em}
+.party .folioColumn.chosen{border-color:#c19252;background:#050403 url(ui/Selected_Decor_Top.png) top center/100% auto no-repeat}
+.party .heroTitle{position:static;display:flex;justify-content:center;height:2.65em}
+.party .heroTitle span{position:absolute;right:.75em;top:.75em}
+.party .folioContent{display:flex;flex-direction:column}
+.party .equipment{flex:1.8}
+.party .experience{margin:0;font-size:.85em}
+.party .bagSide{flex:1}
+.party .overview,.party .spellBook{flex:1;width:100%}
+.party .bookBadge{display:none}
+.party .spellBook .paper,.party .paper{padding:.35em}
+.party .spellRow{display:block;padding:.3em}
+.party .spellRow>span{display:block;width:auto;text-align:left;margin-bottom:.3em}
+.party .preparedStrip>span{display:none}
+.party .spellRow .slot{--s:clamp(23px,1.85vw,44px)}
+.party .subtabs button{min-width:0;flex:auto;padding-inline:.32em}
+.party .reactRow button{padding:.18em;gap:.2em}
+@media(max-width:1150px){
+ #sheet .folio{width:84vw}
+ #sheet.party .folioColumns{overflow-x:auto;padding:4px}
+ .party .folioColumn{min-width:246px}
+ .party .folioHead nav button{padding:.2em;white-space:nowrap}
+}
+@media(max-width:800px){
+ #sheet:has(.folio){padding-left:0}
+ #sheet .folio{width:98vw;overflow:auto}
+ .folioContent{min-width:670px}
+ .party .folioContent{min-width:0}
+ #sheet.party{padding-inline:1vw}
+ .party .currency{display:none}
+ .party .folioHead nav{width:61%;left:24%}
+ .single .currency{top:1.5em}
+}
+.spellRow>div{flex:1;align-items:center}
+.bookPoints{display:inline-block;text-align:center;margin-left:auto;color:#f5e4c6;line-height:1}
+.bookPoints i{display:inline-block;width:.53em;height:.53em;background:#75edff;box-shadow:0 0 5px #00ceff;margin:2px}
+.bookPoints i.spent{background:#283035;box-shadow:0 0 2px #0f1012}
+.folio .slot:disabled{filter:none;opacity:.85}
+.party .folioHead nav button{border-radius:2em;background:#26180d;border:2px solid #76502d}
+.party .folioHead nav button.active{background:radial-gradient(ellipse,#0a687c,#07161d);border-color:#b99458}
+.party .folioColumn.chosen{background:#050403 url(ui/Selected_Decor_Top.png) top center/70% 8px no-repeat}
+.party .heroTitle{padding-top:.12em}
+.pose>.icon{object-fit:contain;max-width:90%;max-height:100%;mask-image:radial-gradient(ellipse closest-side,#000 58%,transparent 100%)}
+.gearCol{width:var(--s)}
+.folio .gearCol>.slot{width:auto;max-width:100%;aspect-ratio:1}
+.folio .gearCol img{width:100%;height:100%}
+
+.single .folioHead,.single .heroTitle{cursor:move;touch-action:none}
+#sheet.single .folioHead nav{display:flex;justify-content:center;align-items:center;gap:0;width:48em;height:4.19em;top:-2.095em;left:50%;transform:translateX(-50%);margin:0;padding:0}
+#sheet.single .folioHead nav button{flex:0 0 3.04em;width:3.04em;height:3.04em;margin:0;display:grid;place-items:center}
+#sheet.single .folioHead nav button .icon{max-height:1.52em;object-fit:contain}
+.folio .saves button{background:linear-gradient(#33271f,#110d0a);clip-path:polygon(50% 0,96% 24%,96% 76%,50% 100%,4% 76%,4% 24%);border:none;color:#eddbbf;line-height:1.1;padding:.65em 0}
+.folio .saves button.trained{background:linear-gradient(#866033,#25180e);color:#fff7d3}
+.tags{display:flex;justify-content:center;flex-wrap:wrap;gap:.45em}
+.tags span{border:1px solid #6f5134;border-radius:1em;padding:.1em .65em}
+#sheet .beast{position:relative;width:min(60vw,105vh);height:90%;padding:.5em;display:grid;grid-template-columns:61% 39%}
+.beast .folioHead{position:absolute;inset:0 0 auto;height:2em;z-index:1}
+.beast .pose{position:relative;inset:auto;min-height:0;overflow:hidden}
+.beast .overview{padding-top:.25em;text-align:center}
+.beast .subtabs{position:relative;z-index:2;margin-inline:2em}
+.beastFace{position:relative;width:5em;height:7em;margin:auto}
+.beastFace .token{display:block;width:100%;height:100%;border:2px ridge #936939;position:relative}
+.beastFace .icon{height:100%;width:100%;object-fit:cover}
+.beastFace .acBadge{position:absolute;left:130%;top:20%}
+.beast .paper{min-height:0;overflow-y:auto}
+.beast button.featureLine{width:100%}
+.folio .slot{position:relative}

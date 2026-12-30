@@ -1,0 +1,29 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>烬火地窟 · Ember Vault</title>
+<link rel="stylesheet" href="./style.css">
+<link rel="stylesheet" href="./native.css">
+<link rel="stylesheet" href="./hud.css">
+<link rel="stylesheet" href="./folio.css">
+<script type="importmap">{"imports":{"three":"../three/build/three.module.js","three/addons/":"../three/"}}</script>
+<body>
+<canvas id="world"></canvas>
+<section id="hud" hidden>
+  <aside></aside><div id="training"></div><header></header><button id="map" data-do="map"><b>Ｎ</b><canvas></canvas><small>烬火地窟</small><span id="coords"></span></button><div id="mapKeys"></div>
+  <section id="decision" hidden></section>
+  <section id="journal"><button data-do="logTab" data-id="all" class="on">冒险记录</button><button data-do="logTab" data-id="chat">对话记录</button><button data-do="fold" id="fold">⌄</button><button type="button" data-do="logSize" data-id="1">＋</button><button type="button" data-do="logSize" data-id="-1">−</button><div id="logs"></div>
+  <form><input maxlength="200" autocomplete="off" placeholder="发言或 .rd20" aria-label="发言或掷骰"><button>发送</button></form></section>
+  <footer class="native"></footer>
+</section>
+<div id="distance" hidden></div><div id="aim" hidden></div>
+<div id="atlas" class="veil" hidden><article><button class="close" data-do="map">×</button><h2>烬火地窟</h2><canvas></canvas><p>滚轮缩放　·　拖动平移　·　点击定位</p></article></div>
+<div id="story" class="veil" hidden><article></article></div>
+<div id="sheet" class="veil" hidden></div>
+<div id="lobby" class="veil">正在连接战局…</div>
+<div id="toast" role="status"></div><div id="hint" hidden></div>
+<script type="module">
+  import('./app.js').catch(error=>{
+    console.error(error)
+    parent.bg3vttDesktop?.failed?.(window,error.message)
+    document.getElementById('lobby').textContent='界面加载失败，请刷新重试。错误信息为 '+error.message
+  })
+</script></body></html>

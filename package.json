@@ -1,0 +1,16 @@
+{
+  "name": "bg3vtt",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "prepare-local": "node tools/setup.mjs",
+    "check": "node --experimental-vm-modules desktop/validate.cjs .",
+    "dev": "npm run prepare-local && node tools/local.mjs"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  }
+}

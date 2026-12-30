@@ -1,0 +1,3114 @@
+[
+ {
+  "id": "ph_acolyte",
+  "kind": "背景",
+  "group": "背景",
+  "name": "侍僧",
+  "en": "Acolyte",
+  "page": 111,
+  "text": "属性值：智力、感知、魅力专长：魔法学徒（牧师）（见第五章）技能熟练：洞悉与宗教工具熟练：书法工具"
+ },
+ {
+  "id": "ph_artisan",
+  "kind": "背景",
+  "group": "背景",
+  "name": "工匠",
+  "en": "Artisan",
+  "page": 111,
+  "text": "属性值：力量、敏捷、智力专长：巧匠（见第五章）技能熟练：调查与游说工具熟练：选择一种工匠工具（参见第六章）"
+ },
+ {
+  "id": "ph_charlatan",
+  "kind": "背景",
+  "group": "背景",
+  "name": "骗子",
+  "en": "Charlatan",
+  "page": 111,
+  "text": "属性值：敏捷、体质、魅力专长：熟习（见第五章）技能熟练：欺瞒和巧手工具熟练：文书伪造工具"
+ },
+ {
+  "id": "ph_criminal",
+  "kind": "背景",
+  "group": "背景",
+  "name": "罪犯",
+  "en": "Criminal",
+  "page": 111,
+  "text": "属性值：敏捷、体质、智力专长：警戒（见第五章）技能熟练：巧手和隐匿工具熟练：盗贼工具"
+ },
+ {
+  "id": "ph_entertainer",
+  "kind": "背景",
+  "group": "背景",
+  "name": "艺人",
+  "en": "Entertainer",
+  "page": 111,
+  "text": "属性值：力量、敏捷、魅力专长：音乐家（见第五章）技能熟练：特技和表演工具熟练：选择一种乐器（见第六章）"
+ },
+ {
+  "id": "ph_farmer",
+  "kind": "背景",
+  "group": "背景",
+  "name": "农民",
+  "en": "Farmer",
+  "page": 111,
+  "text": "属性值：力量、体质、感知专长：健壮（见第五章）技能熟练：驯兽和自然工具熟练：木匠工具"
+ },
+ {
+  "id": "ph_guard",
+  "kind": "背景",
+  "group": "背景",
+  "name": "警卫",
+  "en": "Guard",
+  "page": 111,
+  "text": "属性值：力量、智力、感知专长：警戒（见第五章）技能熟练：运动和察觉工具熟练：选择一种赌具（见第六章）"
+ },
+ {
+  "id": "ph_guide",
+  "kind": "背景",
+  "group": "背景",
+  "name": "向导",
+  "en": "Guide",
+  "page": 111,
+  "text": "属性值：敏捷、体质、感知专长：魔法学徒（德鲁伊）（见第五章）技能熟练：隐匿和求生工具熟练：制图工具"
+ },
+ {
+  "id": "ph_hermit",
+  "kind": "背景",
+  "group": "背景",
+  "name": "隐士",
+  "en": "Hermit",
+  "page": 112,
+  "text": "属性值：体质、感知、魅力专长：医疗师（见第五章）技能熟练：医药与宗教工具熟练：草药工具"
+ },
+ {
+  "id": "ph_merchant",
+  "kind": "背景",
+  "group": "背景",
+  "name": "商人",
+  "en": "Merchant",
+  "page": 112,
+  "text": "属性值：体质、智力、魅力专长：幸运（见第五章）技能熟练：驯兽和游说工具熟练：领航工具"
+ },
+ {
+  "id": "ph_noble",
+  "kind": "背景",
+  "group": "背景",
+  "name": "贵族",
+  "en": "Noble",
+  "page": 112,
+  "text": "属性值：力量、智力、魅力专长：熟习（见第五章）技能熟练：历史和游说工具熟练：选择一种赌具（见第六章）"
+ },
+ {
+  "id": "ph_sage",
+  "kind": "背景",
+  "group": "背景",
+  "name": "智者",
+  "en": "Sage",
+  "page": 112,
+  "text": "属性值：体质、智力、感知专长：魔法学徒（法师）（见第五章）技能熟练：奥秘和历史工具熟练：书法工具"
+ },
+ {
+  "id": "ph_sailor",
+  "kind": "背景",
+  "group": "背景",
+  "name": "水手",
+  "en": "Sailor",
+  "page": 112,
+  "text": "属性值：力量、敏捷、感知专长：酒馆斗殴者（见第五章）技能熟练：特技和察觉工具熟练：领航工具"
+ },
+ {
+  "id": "ph_scribe",
+  "kind": "背景",
+  "group": "背景",
+  "name": "抄写员",
+  "en": "Scribe",
+  "page": 112,
+  "text": "属性值：敏捷、智力、感知专长：熟习（见第五章）技能熟练：调查和察觉工具熟练：书法工具"
+ },
+ {
+  "id": "ph_soldier",
+  "kind": "背景",
+  "group": "背景",
+  "name": "士兵",
+  "en": "Soldier",
+  "page": 112,
+  "text": "属性值：力量、敏捷、体质专长：凶蛮打手（见第五章）技能熟练：运动和威吓工具熟练：选择一种赌具（见第六章）"
+ },
+ {
+  "id": "ph_wayfarer",
+  "kind": "背景",
+  "group": "背景",
+  "name": "流浪者",
+  "en": "Wayfarer",
+  "page": 112,
+  "text": "属性值：敏捷、感知、魅力专长：幸运（见第五章）技能熟练：洞悉和隐匿工具熟练：盗贼工具"
+ },
+ {
+  "id": "ph_alert",
+  "kind": "起源专长",
+  "group": "起源",
+  "name": "警戒",
+  "en": "Alert",
+  "page": 120,
+  "text": ""
+ },
+ {
+  "id": "ph_crafter",
+  "kind": "起源专长",
+  "group": "起源",
+  "name": "巧匠",
+  "en": "Crafter",
+  "page": 120,
+  "text": ""
+ },
+ {
+  "id": "ph_healer",
+  "kind": "起源专长",
+  "group": "起源",
+  "name": "医疗师",
+  "en": "Healer",
+  "page": 120,
+  "text": ""
+ },
+ {
+  "id": "ph_lucky",
+  "kind": "起源专长",
+  "group": "起源",
+  "name": "幸运",
+  "en": "Lucky",
+  "page": 120,
+  "text": ""
+ },
+ {
+  "id": "ph_magicInitiate",
+  "kind": "起源专长",
+  "group": "起源",
+  "name": "魔法学徒",
+  "en": "Magic Initiate",
+  "page": 120,
+  "text": ""
+ },
+ {
+  "id": "ph_musician",
+  "kind": "起源专长",
+  "group": "起源",
+  "name": "音乐家",
+  "en": "Musician",
+  "page": 121,
+  "text": ""
+ },
+ {
+  "id": "ph_savageAttacker",
+  "kind": "起源专长",
+  "group": "起源",
+  "name": "凶蛮打手",
+  "en": "Savage Attacker",
+  "page": 121,
+  "text": ""
+ },
+ {
+  "id": "ph_skilled",
+  "kind": "起源专长",
+  "group": "起源",
+  "name": "熟习",
+  "en": "Skilled",
+  "page": 121,
+  "text": ""
+ },
+ {
+  "id": "ph_tavernBrawler",
+  "kind": "起源专长",
+  "group": "起源",
+  "name": "酒馆斗殴者",
+  "en": "Tavern Brawler",
+  "page": 121,
+  "text": ""
+ },
+ {
+  "id": "ph_tough",
+  "kind": "起源专长",
+  "group": "起源",
+  "name": "健壮",
+  "en": "Tough",
+  "page": 121,
+  "text": ""
+ },
+ {
+  "id": "sp_Aasimar_CelestialResistance",
+  "kind": "种族",
+  "group": "阿斯莫",
+  "name": "天界抗性",
+  "en": "CelestialResistance",
+  "page": 113,
+  "text": ""
+ },
+ {
+  "id": "sp_Aasimar_Darkvision",
+  "kind": "种族",
+  "group": "阿斯莫",
+  "name": "黑暗视觉",
+  "en": "Darkvision",
+  "page": 113,
+  "text": ""
+ },
+ {
+  "id": "sp_Aasimar_HealingHands",
+  "kind": "种族",
+  "group": "阿斯莫",
+  "name": "治愈之手",
+  "en": "HealingHands",
+  "page": 113,
+  "text": ""
+ },
+ {
+  "id": "sp_Aasimar_LightBearer",
+  "kind": "种族",
+  "group": "阿斯莫",
+  "name": "光辉掌者",
+  "en": "LightBearer",
+  "page": 113,
+  "text": ""
+ },
+ {
+  "id": "sp_Aasimar_CelestialRevelation",
+  "kind": "种族",
+  "group": "阿斯莫",
+  "name": "天启",
+  "en": "CelestialRevelation",
+  "page": 113,
+  "text": ""
+ },
+ {
+  "id": "sp_Dragonborn_DraconicAncestry",
+  "kind": "种族",
+  "group": "龙裔",
+  "name": "龙族血统",
+  "en": "DraconicAncestry",
+  "page": 113,
+  "text": ""
+ },
+ {
+  "id": "sp_Dragonborn_BreathWeapon",
+  "kind": "种族",
+  "group": "龙裔",
+  "name": "吐息武器",
+  "en": "BreathWeapon",
+  "page": 113,
+  "text": ""
+ },
+ {
+  "id": "sp_Dragonborn_DamageResistance",
+  "kind": "种族",
+  "group": "龙裔",
+  "name": "伤害抗性",
+  "en": "DamageResistance",
+  "page": 113,
+  "text": ""
+ },
+ {
+  "id": "sp_Dragonborn_Darkvision",
+  "kind": "种族",
+  "group": "龙裔",
+  "name": "黑暗视觉",
+  "en": "Darkvision",
+  "page": 113,
+  "text": ""
+ },
+ {
+  "id": "sp_Dragonborn_DraconicFlight",
+  "kind": "种族",
+  "group": "龙裔",
+  "name": "龙族飞翼",
+  "en": "DraconicFlight",
+  "page": 113,
+  "text": ""
+ },
+ {
+  "id": "sp_Dwarf_Darkvision",
+  "kind": "种族",
+  "group": "矮人",
+  "name": "黑暗视觉",
+  "en": "Darkvision",
+  "page": 114,
+  "text": ""
+ },
+ {
+  "id": "sp_Dwarf_DwarvenResilience",
+  "kind": "种族",
+  "group": "矮人",
+  "name": "矮人体魄",
+  "en": "DwarvenResilience",
+  "page": 114,
+  "text": ""
+ },
+ {
+  "id": "sp_Dwarf_DwarvenToughness",
+  "kind": "种族",
+  "group": "矮人",
+  "name": "矮人刚毅",
+  "en": "DwarvenToughness",
+  "page": 114,
+  "text": ""
+ },
+ {
+  "id": "sp_Dwarf_Stonecunning",
+  "kind": "种族",
+  "group": "矮人",
+  "name": "石中精妙",
+  "en": "Stonecunning",
+  "page": 114,
+  "text": ""
+ },
+ {
+  "id": "sp_Elf_Darkvision",
+  "kind": "种族",
+  "group": "精灵",
+  "name": "黑暗视觉",
+  "en": "Darkvision",
+  "page": 115,
+  "text": ""
+ },
+ {
+  "id": "sp_Elf_FeyAncestry",
+  "kind": "种族",
+  "group": "精灵",
+  "name": "妖精血统",
+  "en": "FeyAncestry",
+  "page": 115,
+  "text": ""
+ },
+ {
+  "id": "sp_Elf_KeenSenses",
+  "kind": "种族",
+  "group": "精灵",
+  "name": "敏锐感官",
+  "en": "KeenSenses",
+  "page": 115,
+  "text": ""
+ },
+ {
+  "id": "sp_Elf_Trance",
+  "kind": "种族",
+  "group": "精灵",
+  "name": "出神",
+  "en": "Trance",
+  "page": 115,
+  "text": ""
+ },
+ {
+  "id": "sp_Elf_ElvenLineage",
+  "kind": "种族",
+  "group": "精灵",
+  "name": "精灵血系",
+  "en": "ElvenLineage",
+  "page": 115,
+  "text": ""
+ },
+ {
+  "id": "sp_Gnome_Darkvision",
+  "kind": "种族",
+  "group": "侏儒",
+  "name": "黑暗视觉",
+  "en": "Darkvision",
+  "page": 116,
+  "text": ""
+ },
+ {
+  "id": "sp_Gnome_GnomeCunning",
+  "kind": "种族",
+  "group": "侏儒",
+  "name": "侏儒狡黠",
+  "en": "GnomeCunning",
+  "page": 116,
+  "text": ""
+ },
+ {
+  "id": "sp_Gnome_ElvenLineage",
+  "kind": "种族",
+  "group": "侏儒",
+  "name": "侏儒血系",
+  "en": "ElvenLineage",
+  "page": 116,
+  "text": ""
+ },
+ {
+  "id": "sp_Goliath_GiantAncestry",
+  "kind": "种族",
+  "group": "歌利亚",
+  "name": "巨人先祖",
+  "en": "GiantAncestry",
+  "page": 116,
+  "text": ""
+ },
+ {
+  "id": "sp_Goliath_CloudsJaunt",
+  "kind": "种族",
+  "group": "歌利亚",
+  "name": "云之远迹",
+  "en": "Cloud'sJaunt",
+  "page": 116,
+  "text": ""
+ },
+ {
+  "id": "sp_Goliath_FiresBurn",
+  "kind": "种族",
+  "group": "歌利亚",
+  "name": "火之燃烧",
+  "en": "Fire'sBurn",
+  "page": 116,
+  "text": ""
+ },
+ {
+  "id": "sp_Goliath_FrostsChill",
+  "kind": "种族",
+  "group": "歌利亚",
+  "name": "霜之刺骨",
+  "en": "Frost'sChill",
+  "page": 116,
+  "text": ""
+ },
+ {
+  "id": "sp_Goliath_HillsTumble",
+  "kind": "种族",
+  "group": "歌利亚",
+  "name": "山之翻撞",
+  "en": "Hill'sTumble",
+  "page": 116,
+  "text": ""
+ },
+ {
+  "id": "sp_Goliath_StonesEndurance",
+  "kind": "种族",
+  "group": "歌利亚",
+  "name": "石之坚韧",
+  "en": "Stone'sEndurance",
+  "page": 116,
+  "text": ""
+ },
+ {
+  "id": "sp_Goliath_StormsThunder",
+  "kind": "种族",
+  "group": "歌利亚",
+  "name": "岚之暴鸣",
+  "en": "Storm'sThunder",
+  "page": 116,
+  "text": ""
+ },
+ {
+  "id": "sp_Goliath_LargeForm",
+  "kind": "种族",
+  "group": "歌利亚",
+  "name": "大型形态",
+  "en": "LargeForm",
+  "page": 116,
+  "text": ""
+ },
+ {
+  "id": "sp_Goliath_PowerfulBuild",
+  "kind": "种族",
+  "group": "歌利亚",
+  "name": "身强力壮",
+  "en": "PowerfulBuild",
+  "page": 116,
+  "text": ""
+ },
+ {
+  "id": "sp_Halfling_Brave",
+  "kind": "种族",
+  "group": "半身人",
+  "name": "勇气",
+  "en": "Brave",
+  "page": 117,
+  "text": ""
+ },
+ {
+  "id": "sp_Halfling_HalflingNimbleness",
+  "kind": "种族",
+  "group": "半身人",
+  "name": "半身人灵巧",
+  "en": "HalflingNimbleness",
+  "page": 117,
+  "text": ""
+ },
+ {
+  "id": "sp_Halfling_Lucky",
+  "kind": "种族",
+  "group": "半身人",
+  "name": "幸运",
+  "en": "Lucky",
+  "page": 117,
+  "text": ""
+ },
+ {
+  "id": "sp_Halfling_NaturallyStealthy",
+  "kind": "种族",
+  "group": "半身人",
+  "name": "天生善匿",
+  "en": "NaturallyStealthy",
+  "page": 117,
+  "text": ""
+ },
+ {
+  "id": "sp_Human_Resourceful",
+  "kind": "种族",
+  "group": "人类",
+  "name": "适应力",
+  "en": "Resourceful",
+  "page": 117,
+  "text": ""
+ },
+ {
+  "id": "sp_Human_Skillful",
+  "kind": "种族",
+  "group": "人类",
+  "name": "技能",
+  "en": "Skillful",
+  "page": 117,
+  "text": ""
+ },
+ {
+  "id": "sp_Human_Versatile",
+  "kind": "种族",
+  "group": "人类",
+  "name": "多才多艺",
+  "en": "Versatile",
+  "page": 117,
+  "text": ""
+ },
+ {
+  "id": "sp_Orc_AdrenalineRush",
+  "kind": "种族",
+  "group": "兽人",
+  "name": "激昂冲锋",
+  "en": "AdrenalineRush",
+  "page": 117,
+  "text": ""
+ },
+ {
+  "id": "sp_Orc_Darkvision",
+  "kind": "种族",
+  "group": "兽人",
+  "name": "黑暗视觉",
+  "en": "Darkvision",
+  "page": 117,
+  "text": ""
+ },
+ {
+  "id": "sp_Orc_RelentlessEndurance",
+  "kind": "种族",
+  "group": "兽人",
+  "name": "坚韧不屈",
+  "en": "RelentlessEndurance",
+  "page": 117,
+  "text": ""
+ },
+ {
+  "id": "sp_Tiefling_Darkvision",
+  "kind": "种族",
+  "group": "提夫林",
+  "name": "黑暗视觉",
+  "en": "Darkvision",
+  "page": 118,
+  "text": ""
+ },
+ {
+  "id": "sp_Tiefling_OtherworldlyPresence",
+  "kind": "种族",
+  "group": "提夫林",
+  "name": "异界存在",
+  "en": "OtherworldlyPresence",
+  "page": 118,
+  "text": ""
+ },
+ {
+  "id": "sp_Tiefling_FiendishLegacy",
+  "kind": "种族",
+  "group": "提夫林",
+  "name": "邪魔遗赠",
+  "en": "FiendishLegacy",
+  "page": 118,
+  "text": ""
+ },
+ {
+  "id": "cl_Barbarian_Rage",
+  "kind": "职业",
+  "group": "野蛮人",
+  "name": "狂暴",
+  "en": "Rage",
+  "page": 37,
+  "text": "",
+  "tier": 1
+ },
+ {
+  "id": "cl_Barbarian_UnarmoredDefense",
+  "kind": "职业",
+  "group": "野蛮人",
+  "name": "无甲防御",
+  "en": "Unarmored Defense",
+  "page": 38,
+  "text": "",
+  "tier": 1
+ },
+ {
+  "id": "cl_Barbarian_WeaponMastery",
+  "kind": "职业",
+  "group": "野蛮人",
+  "name": "武器精通",
+  "en": "Weapon Mastery",
+  "page": 38,
+  "text": "",
+  "tier": 1
+ },
+ {
+  "id": "cl_Barbarian_DangerSense",
+  "kind": "职业",
+  "group": "野蛮人",
+  "name": "危机感应",
+  "en": "Danger Sense",
+  "page": 38,
+  "text": "",
+  "tier": 2
+ },
+ {
+  "id": "cl_Barbarian_RecklessAttack",
+  "kind": "职业",
+  "group": "野蛮人",
+  "name": "鲁莽攻击",
+  "en": "Reckless Attack",
+  "page": 38,
+  "text": "",
+  "tier": 2
+ },
+ {
+  "id": "cl_Bard_BardicInspiration",
+  "kind": "职业",
+  "group": "吟游诗人",
+  "name": "吟游诗人激励",
+  "en": "Bardic Inspiration",
+  "page": 42,
+  "text": "",
+  "tier": 1
+ },
+ {
+  "id": "cl_Bard_Spellcasting",
+  "kind": "职业",
+  "group": "吟游诗人",
+  "name": "施法",
+  "en": "Spellcasting",
+  "page": 42,
+  "text": "",
+  "tier": 1
+ },
+ {
+  "id": "cl_Bard_Expertise",
+  "kind": "职业",
+  "group": "吟游诗人",
+  "name": "专精",
+  "en": "Expertise",
+  "page": 42,
+  "text": "",
+  "tier": 2
+ },
+ {
+  "id": "cl_Bard_JackofAllTrades",
+  "kind": "职业",
+  "group": "吟游诗人",
+  "name": "万事通",
+  "en": "Jack of All Trades",
+  "page": 42,
+  "text": "",
+  "tier": 2
+ },
+ {
+  "id": "cl_Cleric_Spellcasting",
+  "kind": "职业",
+  "group": "牧师",
+  "name": "施法",
+  "en": "Spellcasting",
+  "page": 48,
+  "text": "",
+  "tier": 1
+ },
+ {
+  "id": "cl_Cleric_DivineOrder",
+  "kind": "职业",
+  "group": "牧师",
+  "name": "圣职",
+  "en": "Divine Order",
+  "page": 48,
+  "text": "",
+  "tier": 1
+ },
+ {
+  "id": "cl_Cleric_ChannelDivinity",
+  "kind": "职业",
+  "group": "牧师",
+  "name": "引导神力",
+  "en": "Channel Divinity",
+  "page": 48,
+  "text": "",
+  "tier": 2
+ },
+ {
+  "id": "cl_Druid_Spellcasting",
+  "kind": "职业",
+  "group": "德鲁伊",
+  "name": "施法",
+  "en": "Spellcasting",
+  "page": 54,
+  "text": "",
+  "tier": 1
+ },
+ {
+  "id": "cl_Druid_Druidic",
+  "kind": "职业",
+  "group": "德鲁伊",
+  "name": "德鲁伊语",
+  "en": "Druidic",
+  "page": 54,
+  "text": "",
+  "tier": 1
+ },
+ {
+  "id": "cl_Druid_PrimalOrder",
+  "kind": "职业",
+  "group": "德鲁伊",
+  "name": "原初职能",
+  "en": "Primal Order",
+  "page": 54,
+  "text": "",
+  "tier": 1
+ },
+ {
+  "id": "cl_Druid_WildShape",
+  "kind": "职业",
+  "group": "德鲁伊",
+  "name": "荒野变形",
+  "en": "Wild Shape",
+  "page": 54,
+  "text": "",
+  "tier": 2
+ },
+ {
+  "id": "cl_Druid_WildCompanion",
+  "kind": "职业",
+  "group": "德鲁伊",
+  "name": "荒野伙伴",
+  "en": "Wild Companion",
+  "page": 55,
+  "text": "",
+  "tier": 2
+ },
+ {
+  "id": "cl_Fighter_FightingStyle",
+  "kind": "职业",
+  "group": "战士",
+  "name": "战斗风格",
+  "en": "Fighting Style",
+  "page": 60,
+  "text": "",
+  "tier": 1
+ },
+ {
+  "id": "cl_Fighter_SecondWind",
+  "kind": "职业",
+  "group": "战士",
+  "name": "回气",
+  "en": "Second Wind",
+  "page": 60,
+  "text": "",
+  "tier": 1
+ },
+ {
+  "id": "cl_Fighter_WeaponMastery",
+  "kind": "职业",
+  "group": "战士",
+  "name": "武器精通",
+  "en": "Weapon Mastery",
+  "page": 60,
+  "text": "",
+  "tier": 1
+ },
+ {
+  "id": "cl_Fighter_ActionSurge",
+  "kind": "职业",
+  "group": "战士",
+  "name": "动作如潮",
+  "en": "Action Surge",
+  "page": 60,
+  "text": "",
+  "tier": 2
+ },
+ {
+  "id": "cl_Fighter_TacticalMind",
+  "kind": "职业",
+  "group": "战士",
+  "name": "战术思维",
+  "en": "Tactical Mind",
+  "page": 61,
+  "text": "",
+  "tier": 2
+ },
+ {
+  "id": "cl_Monk_MartialArts",
+  "kind": "职业",
+  "group": "武僧",
+  "name": "武艺",
+  "en": "Martial Arts",
+  "page": 65,
+  "text": "",
+  "tier": 1
+ },
+ {
+  "id": "cl_Monk_UnarmoredDefense",
+  "kind": "职业",
+  "group": "武僧",
+  "name": "无甲防御",
+  "en": "Unarmored Defense",
+  "page": 65,
+  "text": "",
+  "tier": 1
+ },
+ {
+  "id": "cl_Monk_MonksFocus",
+  "kind": "职业",
+  "group": "武僧",
+  "name": "武僧武功",
+  "en": "Monk's Focus",
+  "page": 65,
+  "text": "",
+  "tier": 2
+ },
+ {
+  "id": "cl_Monk_UnarmoredMovement",
+  "kind": "职业",
+  "group": "武僧",
+  "name": "无甲移动",
+  "en": "Unarmored Movement",
+  "page": 66,
+  "text": "",
+  "tier": 2
+ },
+ {
+  "id": "cl_Monk_UncannyMetabolism",
+  "kind": "职业",
+  "group": "武僧",
+  "name": "运转周天",
+  "en": "Uncanny Metabolism",
+  "page": 66,
+  "text": "",
+  "tier": 2
+ },
+ {
+  "id": "cl_Paladin_LayonHands",
+  "kind": "职业",
+  "group": "圣武士",
+  "name": "圣疗",
+  "en": "Lay on Hands",
+  "page": 70,
+  "text": "",
+  "tier": 1
+ },
+ {
+  "id": "cl_Paladin_Spellcasting",
+  "kind": "职业",
+  "group": "圣武士",
+  "name": "施法",
+  "en": "Spellcasting",
+  "page": 70,
+  "text": "",
+  "tier": 1
+ },
+ {
+  "id": "cl_Paladin_WeaponMastery",
+  "kind": "职业",
+  "group": "圣武士",
+  "name": "武器精通",
+  "en": "Weapon Mastery",
+  "page": 70,
+  "text": "",
+  "tier": 1
+ },
+ {
+  "id": "cl_Paladin_FightingStyle",
+  "kind": "职业",
+  "group": "圣武士",
+  "name": "战斗风格",
+  "en": "Fighting Style",
+  "page": 70,
+  "text": "",
+  "tier": 2
+ },
+ {
+  "id": "cl_Paladin_PaladinsSmite",
+  "kind": "职业",
+  "group": "圣武士",
+  "name": "圣武斩",
+  "en": "Paladin's Smite",
+  "page": 70,
+  "text": "",
+  "tier": 2
+ },
+ {
+  "id": "cl_Ranger_Spellcasting",
+  "kind": "职业",
+  "group": "游侠",
+  "name": "施法",
+  "en": "Spellcasting",
+  "page": 76,
+  "text": "",
+  "tier": 1
+ },
+ {
+  "id": "cl_Ranger_FavoredEnemy",
+  "kind": "职业",
+  "group": "游侠",
+  "name": "宿敌",
+  "en": "Favored Enemy",
+  "page": 76,
+  "text": "",
+  "tier": 1
+ },
+ {
+  "id": "cl_Ranger_WeaponMastery",
+  "kind": "职业",
+  "group": "游侠",
+  "name": "武器精通",
+  "en": "Weapon Mastery",
+  "page": 76,
+  "text": "",
+  "tier": 1
+ },
+ {
+  "id": "cl_Ranger_DeftExplorer",
+  "kind": "职业",
+  "group": "游侠",
+  "name": "熟练探险家",
+  "en": "Deft Explorer",
+  "page": 76,
+  "text": "",
+  "tier": 2
+ },
+ {
+  "id": "cl_Ranger_FightingStyle",
+  "kind": "职业",
+  "group": "游侠",
+  "name": "战斗风格",
+  "en": "Fighting Style",
+  "page": 76,
+  "text": "",
+  "tier": 2
+ },
+ {
+  "id": "cl_Rogue_Expertise",
+  "kind": "职业",
+  "group": "游荡者",
+  "name": "专精",
+  "en": "Expertise",
+  "page": 81,
+  "text": "",
+  "tier": 1
+ },
+ {
+  "id": "cl_Rogue_SneakAttack",
+  "kind": "职业",
+  "group": "游荡者",
+  "name": "偷袭",
+  "en": "Sneak Attack",
+  "page": 81,
+  "text": "",
+  "tier": 1
+ },
+ {
+  "id": "cl_Rogue_ThievesCant",
+  "kind": "职业",
+  "group": "游荡者",
+  "name": "盗贼黑话",
+  "en": "Thieves' Cant",
+  "page": 81,
+  "text": "",
+  "tier": 1
+ },
+ {
+  "id": "cl_Rogue_WeaponMastery",
+  "kind": "职业",
+  "group": "游荡者",
+  "name": "武器精通",
+  "en": "Weapon Mastery",
+  "page": 81,
+  "text": "",
+  "tier": 1
+ },
+ {
+  "id": "cl_Rogue_CunningAction",
+  "kind": "职业",
+  "group": "游荡者",
+  "name": "灵巧动作",
+  "en": "Cunning Action",
+  "page": 81,
+  "text": "",
+  "tier": 2
+ },
+ {
+  "id": "cl_Sorcerer_Spellcasting",
+  "kind": "职业",
+  "group": "术士",
+  "name": "施法",
+  "en": "Spellcasting",
+  "page": 87,
+  "text": "",
+  "tier": 1
+ },
+ {
+  "id": "cl_Sorcerer_InnateSorcery",
+  "kind": "职业",
+  "group": "术士",
+  "name": "先天术法",
+  "en": "Innate Sorcery",
+  "page": 87,
+  "text": "",
+  "tier": 1
+ },
+ {
+  "id": "cl_Sorcerer_FontofMagic",
+  "kind": "职业",
+  "group": "术士",
+  "name": "魔力泉涌",
+  "en": "Font of Magic",
+  "page": 87,
+  "text": "",
+  "tier": 2
+ },
+ {
+  "id": "cl_Sorcerer_Metamagic",
+  "kind": "职业",
+  "group": "术士",
+  "name": "超魔法",
+  "en": "Metamagic",
+  "page": 87,
+  "text": "",
+  "tier": 2
+ },
+ {
+  "id": "cl_Warlock_EldritchInvocations",
+  "kind": "职业",
+  "group": "魔契师",
+  "name": "魔能祈唤",
+  "en": "Eldritch Invocations",
+  "page": 96,
+  "text": "",
+  "tier": 1
+ },
+ {
+  "id": "cl_Warlock_PactMagic",
+  "kind": "职业",
+  "group": "魔契师",
+  "name": "契约魔法",
+  "en": "Pact Magic",
+  "page": 96,
+  "text": "",
+  "tier": 1
+ },
+ {
+  "id": "cl_Warlock_MagicalCunning",
+  "kind": "职业",
+  "group": "魔契师",
+  "name": "秘法回流",
+  "en": "Magical Cunning",
+  "page": 96,
+  "text": "",
+  "tier": 2
+ },
+ {
+  "id": "cl_Wizard_Spellcasting",
+  "kind": "职业",
+  "group": "法师",
+  "name": "施法",
+  "en": "Spellcasting",
+  "page": 104,
+  "text": "",
+  "tier": 1
+ },
+ {
+  "id": "cl_Wizard_RitualAdept",
+  "kind": "职业",
+  "group": "法师",
+  "name": "仪式学家",
+  "en": "Ritual Adept",
+  "page": 104,
+  "text": "",
+  "tier": 1
+ },
+ {
+  "id": "cl_Wizard_ArcaneRecovery",
+  "kind": "职业",
+  "group": "法师",
+  "name": "奥术回想",
+  "en": "Arcane Recovery",
+  "page": 104,
+  "text": "",
+  "tier": 1
+ },
+ {
+  "id": "cl_Wizard_Scholar",
+  "kind": "职业",
+  "group": "法师",
+  "name": "学者",
+  "en": "Scholar",
+  "page": 104,
+  "text": "",
+  "tier": 2
+ },
+ {
+  "id": "ph_acidSplash",
+  "kind": "法术",
+  "group": "戏法",
+  "name": "酸液飞溅",
+  "en": "Acid Splash",
+  "page": 148,
+  "text": "",
+  "level": 0,
+  "time": "动作",
+  "range": 12.0,
+  "classes": [
+   "术士",
+   "法师"
+  ]
+ },
+ {
+  "id": "ph_bladeWard",
+  "kind": "法术",
+  "group": "戏法",
+  "name": "剑刃防护",
+  "en": "Blade Ward",
+  "page": 148,
+  "text": "持续时间：专注",
+  "level": 0,
+  "time": "动作",
+  "range": 0,
+  "classes": [
+   "吟游诗人",
+   "术士",
+   "魔契师",
+   "法师"
+  ]
+ },
+ {
+  "id": "ph_chillTouch",
+  "kind": "法术",
+  "group": "戏法",
+  "name": "颤栗之触",
+  "en": "Chill Touch",
+  "page": 148,
+  "text": "",
+  "level": 0,
+  "time": "动作",
+  "range": 1,
+  "classes": [
+   "术士",
+   "魔契师",
+   "法师"
+  ]
+ },
+ {
+  "id": "ph_dancingLights",
+  "kind": "法术",
+  "group": "戏法",
+  "name": "舞光术",
+  "en": "Dancing Lights",
+  "page": 148,
+  "text": "持续时间：专注",
+  "level": 0,
+  "time": "动作",
+  "range": 24.0,
+  "classes": [
+   "吟游诗人",
+   "术士",
+   "法师"
+  ]
+ },
+ {
+  "id": "ph_druidcraft",
+  "kind": "法术",
+  "group": "戏法",
+  "name": "德鲁伊伎俩",
+  "en": "Druidcraft",
+  "page": 148,
+  "text": "",
+  "level": 0,
+  "time": "动作",
+  "range": 6.0,
+  "classes": [
+   "德鲁伊"
+  ]
+ },
+ {
+  "id": "ph_eldritchBlast",
+  "kind": "法术",
+  "group": "戏法",
+  "name": "魔能爆",
+  "en": "Eldritch Blast",
+  "page": 148,
+  "text": "",
+  "level": 0,
+  "time": "动作",
+  "range": 24.0,
+  "classes": [
+   "魔契师"
+  ]
+ },
+ {
+  "id": "ph_elementalism",
+  "kind": "法术",
+  "group": "戏法",
+  "name": "四象法门",
+  "en": "Elementalism",
+  "page": 148,
+  "text": "",
+  "level": 0,
+  "time": "动作",
+  "range": 6.0,
+  "classes": [
+   "德鲁伊",
+   "术士",
+   "法师"
+  ]
+ },
+ {
+  "id": "bolt",
+  "kind": "法术",
+  "group": "戏法",
+  "name": "火焰箭",
+  "en": "Fire Bolt",
+  "page": 149,
+  "text": "",
+  "level": 0,
+  "time": "动作",
+  "range": 24.0,
+  "classes": [
+   "术士",
+   "法师"
+  ]
+ },
+ {
+  "id": "ph_friends",
+  "kind": "法术",
+  "group": "戏法",
+  "name": "交友术",
+  "en": "Friends",
+  "page": 149,
+  "text": "持续时间：专注",
+  "level": 0,
+  "time": "动作",
+  "range": 2.0,
+  "classes": [
+   "吟游诗人",
+   "术士",
+   "魔契师",
+   "法师"
+  ]
+ },
+ {
+  "id": "guidance",
+  "kind": "法术",
+  "group": "戏法",
+  "name": "神导术",
+  "en": "Guidance",
+  "page": 149,
+  "text": "持续时间：专注",
+  "level": 0,
+  "time": "动作",
+  "range": 1,
+  "classes": [
+   "牧师",
+   "德鲁伊"
+  ]
+ },
+ {
+  "id": "light",
+  "kind": "法术",
+  "group": "戏法",
+  "name": "光亮术",
+  "en": "Light",
+  "page": 149,
+  "text": "",
+  "level": 0,
+  "time": "动作",
+  "range": 1,
+  "classes": [
+   "吟游诗人",
+   "牧师",
+   "术士",
+   "法师"
+  ]
+ },
+ {
+  "id": "hand",
+  "kind": "法术",
+  "group": "戏法",
+  "name": "法师之手",
+  "en": "Mage Hand",
+  "page": 149,
+  "text": "",
+  "level": 0,
+  "time": "动作",
+  "range": 6.0,
+  "classes": [
+   "吟游诗人",
+   "术士",
+   "魔契师",
+   "法师"
+  ]
+ },
+ {
+  "id": "ph_mending",
+  "kind": "法术",
+  "group": "戏法",
+  "name": "修复术",
+  "en": "Mending",
+  "page": 149,
+  "text": "",
+  "level": 0,
+  "time": "1分钟",
+  "range": 1,
+  "classes": [
+   "吟游诗人",
+   "牧师",
+   "德鲁伊",
+   "术士",
+   "法师"
+  ]
+ },
+ {
+  "id": "ph_message",
+  "kind": "法术",
+  "group": "戏法",
+  "name": "传讯术",
+  "en": "Message",
+  "page": 150,
+  "text": "",
+  "level": 0,
+  "time": "动作",
+  "range": 24.0,
+  "classes": [
+   "吟游诗人",
+   "德鲁伊",
+   "术士",
+   "法师"
+  ]
+ },
+ {
+  "id": "ph_mindSliver",
+  "kind": "法术",
+  "group": "戏法",
+  "name": "心灵之楔",
+  "en": "Mind Sliver",
+  "page": 150,
+  "text": "",
+  "level": 0,
+  "time": "动作",
+  "range": 12.0,
+  "classes": [
+   "术士",
+   "魔契师",
+   "法师"
+  ]
+ },
+ {
+  "id": "ph_minorIllusion",
+  "kind": "法术",
+  "group": "戏法",
+  "name": "次级幻象",
+  "en": "Minor Illusion",
+  "page": 150,
+  "text": "",
+  "level": 0,
+  "time": "动作",
+  "range": 6.0,
+  "classes": [
+   "吟游诗人",
+   "术士",
+   "魔契师",
+   "法师"
+  ]
+ },
+ {
+  "id": "ph_poisonSpray",
+  "kind": "法术",
+  "group": "戏法",
+  "name": "毒气喷涌",
+  "en": "Poison Spray",
+  "page": 150,
+  "text": "",
+  "level": 0,
+  "time": "动作",
+  "range": 6.0,
+  "classes": [
+   "德鲁伊",
+   "术士",
+   "魔契师",
+   "法师"
+  ]
+ },
+ {
+  "id": "trick",
+  "kind": "法术",
+  "group": "戏法",
+  "name": "魔法伎俩",
+  "en": "Prestidigitation",
+  "page": 150,
+  "text": "",
+  "level": 0,
+  "time": "动作",
+  "range": 2.0,
+  "classes": [
+   "吟游诗人",
+   "术士",
+   "魔契师",
+   "法师"
+  ]
+ },
+ {
+  "id": "ph_produceFlame",
+  "kind": "法术",
+  "group": "戏法",
+  "name": "燃火术",
+  "en": "Produce Flame",
+  "page": 150,
+  "text": "",
+  "level": 0,
+  "time": "附赠动作",
+  "range": 0,
+  "classes": [
+   "德鲁伊"
+  ]
+ },
+ {
+  "id": "ph_rayofFrost",
+  "kind": "法术",
+  "group": "戏法",
+  "name": "冷冻射线",
+  "en": "Ray of Frost",
+  "page": 151,
+  "text": "",
+  "level": 0,
+  "time": "动作",
+  "range": 12.0,
+  "classes": [
+   "术士",
+   "法师"
+  ]
+ },
+ {
+  "id": "ph_resistance",
+  "kind": "法术",
+  "group": "戏法",
+  "name": "抵抗术",
+  "en": "Resistance",
+  "page": 151,
+  "text": "持续时间：专注",
+  "level": 0,
+  "time": "动作",
+  "range": 1,
+  "classes": [
+   "牧师",
+   "德鲁伊"
+  ]
+ },
+ {
+  "id": "ph_sacredFlame",
+  "kind": "法术",
+  "group": "戏法",
+  "name": "圣火术",
+  "en": "Sacred Flame",
+  "page": 151,
+  "text": "",
+  "level": 0,
+  "time": "动作",
+  "range": 12.0,
+  "classes": [
+   "牧师"
+  ]
+ },
+ {
+  "id": "ph_shillelagh",
+  "kind": "法术",
+  "group": "戏法",
+  "name": "橡棍术",
+  "en": "Shillelagh",
+  "page": 151,
+  "text": "",
+  "level": 0,
+  "time": "附赠动作",
+  "range": 0,
+  "classes": [
+   "德鲁伊"
+  ]
+ },
+ {
+  "id": "ph_shockingGrasp",
+  "kind": "法术",
+  "group": "戏法",
+  "name": "电爪",
+  "en": "Shocking Grasp",
+  "page": 151,
+  "text": "",
+  "level": 0,
+  "time": "动作",
+  "range": 1,
+  "classes": [
+   "术士",
+   "法师"
+  ]
+ },
+ {
+  "id": "ph_sorcerousBurst",
+  "kind": "法术",
+  "group": "戏法",
+  "name": "术法爆发",
+  "en": "Sorcerous Burst",
+  "page": 151,
+  "text": "",
+  "level": 0,
+  "time": "动作",
+  "range": 24.0,
+  "classes": [
+   "术士"
+  ]
+ },
+ {
+  "id": "ph_sparetheDying",
+  "kind": "法术",
+  "group": "戏法",
+  "name": "维生术",
+  "en": "Spare the Dying",
+  "page": 151,
+  "text": "",
+  "level": 0,
+  "time": "动作",
+  "range": 3.0,
+  "classes": [
+   "牧师",
+   "德鲁伊"
+  ]
+ },
+ {
+  "id": "wisp",
+  "kind": "法术",
+  "group": "戏法",
+  "name": "点点星芒",
+  "en": "Starry Wisp",
+  "page": 152,
+  "text": "",
+  "level": 0,
+  "time": "动作",
+  "range": 12.0,
+  "classes": [
+   "吟游诗人",
+   "德鲁伊"
+  ]
+ },
+ {
+  "id": "thaumaturgy",
+  "kind": "法术",
+  "group": "戏法",
+  "name": "奇术",
+  "en": "Thaumaturgy",
+  "page": 152,
+  "text": "",
+  "level": 0,
+  "time": "动作",
+  "range": 6.0,
+  "classes": [
+   "牧师"
+  ]
+ },
+ {
+  "id": "ph_thornWhip",
+  "kind": "法术",
+  "group": "戏法",
+  "name": "荆棘之鞭",
+  "en": "Thorn Whip",
+  "page": 152,
+  "text": "",
+  "level": 0,
+  "time": "动作",
+  "range": 6.0,
+  "classes": [
+   "德鲁伊"
+  ]
+ },
+ {
+  "id": "ph_thunderclap",
+  "kind": "法术",
+  "group": "戏法",
+  "name": "鸣雷破",
+  "en": "Thunderclap",
+  "page": 152,
+  "text": "",
+  "level": 0,
+  "time": "动作",
+  "range": 0,
+  "classes": [
+   "吟游诗人",
+   "德鲁伊",
+   "术士",
+   "魔契师",
+   "法师"
+  ]
+ },
+ {
+  "id": "ph_tolltheDead",
+  "kind": "法术",
+  "group": "戏法",
+  "name": "亡者丧钟",
+  "en": "Toll the Dead",
+  "page": 152,
+  "text": "",
+  "level": 0,
+  "time": "动作",
+  "range": 12.0,
+  "classes": [
+   "牧师",
+   "魔契师",
+   "法师"
+  ]
+ },
+ {
+  "id": "ph_trueStrike",
+  "kind": "法术",
+  "group": "戏法",
+  "name": "克敌先击",
+  "en": "True Strike",
+  "page": 152,
+  "text": "",
+  "level": 0,
+  "time": "动作",
+  "range": 0,
+  "classes": [
+   "吟游诗人",
+   "术士",
+   "魔契师",
+   "法师"
+  ]
+ },
+ {
+  "id": "ph_viciousMockery",
+  "kind": "法术",
+  "group": "戏法",
+  "name": "恶言相加",
+  "en": "Vicious Mockery",
+  "page": 152,
+  "text": "",
+  "level": 0,
+  "time": "动作",
+  "range": 12.0,
+  "classes": [
+   "吟游诗人"
+  ]
+ },
+ {
+  "id": "ph_wordofRadiance",
+  "kind": "法术",
+  "group": "戏法",
+  "name": "光耀祷词",
+  "en": "Word of Radiance",
+  "page": 153,
+  "text": "",
+  "level": 0,
+  "time": "动作",
+  "range": 0,
+  "classes": [
+   "牧师"
+  ]
+ },
+ {
+  "id": "ph_alarm",
+  "kind": "法术",
+  "group": "一环",
+  "name": "警报术",
+  "en": "Alarm",
+  "page": 153,
+  "text": "",
+  "level": 1,
+  "time": "1分钟或仪式",
+  "range": 6.0,
+  "classes": [
+   "游侠",
+   "法师"
+  ]
+ },
+ {
+  "id": "ph_animalFriendship",
+  "kind": "法术",
+  "group": "一环",
+  "name": "化兽为友",
+  "en": "Animal Friendship",
+  "page": 153,
+  "text": " 升环",
+  "level": 1,
+  "time": "动作",
+  "range": 6.0,
+  "classes": [
+   "吟游诗人",
+   "德鲁伊",
+   "游侠"
+  ]
+ },
+ {
+  "id": "ph_armorofAgathys",
+  "kind": "法术",
+  "group": "一环",
+  "name": "黯冰狱铠",
+  "en": "Armor of Agathys",
+  "page": 153,
+  "text": " 升环",
+  "level": 1,
+  "time": "附赠动作",
+  "range": 0,
+  "classes": [
+   "魔契师"
+  ]
+ },
+ {
+  "id": "ph_armsofHadar",
+  "kind": "法术",
+  "group": "一环",
+  "name": "哈达之臂",
+  "en": "Arms of Hadar",
+  "page": 153,
+  "text": " 升环",
+  "level": 1,
+  "time": "动作",
+  "range": 0,
+  "classes": [
+   "魔契师"
+  ]
+ },
+ {
+  "id": "ph_bane",
+  "kind": "法术",
+  "group": "一环",
+  "name": "灾祸术",
+  "en": "Bane",
+  "page": 153,
+  "text": "持续时间：专注 升环",
+  "level": 1,
+  "time": "动作",
+  "range": 6.0,
+  "classes": [
+   "吟游诗人",
+   "牧师",
+   "魔契师"
+  ]
+ },
+ {
+  "id": "bless",
+  "kind": "法术",
+  "group": "一环",
+  "name": "祝福术",
+  "en": "Bless",
+  "page": 153,
+  "text": "持续时间：专注 升环",
+  "level": 1,
+  "time": "动作",
+  "range": 6.0,
+  "classes": [
+   "牧师",
+   "圣武士"
+  ]
+ },
+ {
+  "id": "ph_burningHands",
+  "kind": "法术",
+  "group": "一环",
+  "name": "燃烧之手",
+  "en": "Burning Hands",
+  "page": 154,
+  "text": " 升环",
+  "level": 1,
+  "time": "动作",
+  "range": 0,
+  "classes": [
+   "术士",
+   "法师"
+  ]
+ },
+ {
+  "id": "ph_charmPerson",
+  "kind": "法术",
+  "group": "一环",
+  "name": "魅惑类人",
+  "en": "Charm Person",
+  "page": 154,
+  "text": " 升环",
+  "level": 1,
+  "time": "动作",
+  "range": 6.0,
+  "classes": [
+   "吟游诗人",
+   "德鲁伊",
+   "术士",
+   "魔契师",
+   "法师"
+  ]
+ },
+ {
+  "id": "ph_chromaticOrb",
+  "kind": "法术",
+  "group": "一环",
+  "name": "繁彩球",
+  "en": "Chromatic Orb",
+  "page": 154,
+  "text": " 升环",
+  "level": 1,
+  "time": "动作",
+  "range": 18.0,
+  "classes": [
+   "术士",
+   "法师"
+  ]
+ },
+ {
+  "id": "ph_colorSpray",
+  "kind": "法术",
+  "group": "一环",
+  "name": "七彩喷射",
+  "en": "Color Spray",
+  "page": 154,
+  "text": "",
+  "level": 1,
+  "time": "动作",
+  "range": 0,
+  "classes": [
+   "吟游诗人",
+   "术士",
+   "法师"
+  ]
+ },
+ {
+  "id": "ph_command",
+  "kind": "法术",
+  "group": "一环",
+  "name": "命令术",
+  "en": "Command",
+  "page": 154,
+  "text": " 升环",
+  "level": 1,
+  "time": "动作",
+  "range": 12.0,
+  "classes": [
+   "吟游诗人",
+   "牧师",
+   "圣武士"
+  ]
+ },
+ {
+  "id": "ph_compelledDuel",
+  "kind": "法术",
+  "group": "一环",
+  "name": "强令对决",
+  "en": "Compelled Duel",
+  "page": 154,
+  "text": "持续时间：专注",
+  "level": 1,
+  "time": "附赠动作",
+  "range": 6.0,
+  "classes": [
+   "圣武士"
+  ]
+ },
+ {
+  "id": "languages",
+  "kind": "法术",
+  "group": "一环",
+  "name": "通晓语言",
+  "en": "Comprehend Languages",
+  "page": 155,
+  "text": "",
+  "level": 1,
+  "time": "动作或仪式",
+  "range": 0,
+  "classes": [
+   "吟游诗人",
+   "术士",
+   "魔契师",
+   "法师"
+  ]
+ },
+ {
+  "id": "ph_createorDestroyWater",
+  "kind": "法术",
+  "group": "一环",
+  "name": "造水术/枯水术",
+  "en": "Create or Destroy Water",
+  "page": 155,
+  "text": " 升环",
+  "level": 1,
+  "time": "动作",
+  "range": 6.0,
+  "classes": [
+   "牧师",
+   "德鲁伊"
+  ]
+ },
+ {
+  "id": "heal",
+  "kind": "法术",
+  "group": "一环",
+  "name": "疗伤术",
+  "en": "Cure Wounds",
+  "page": 155,
+  "text": " 升环",
+  "level": 1,
+  "time": "动作",
+  "range": 1,
+  "classes": [
+   "吟游诗人",
+   "牧师",
+   "德鲁伊",
+   "圣武士",
+   "游侠"
+  ]
+ },
+ {
+  "id": "ph_detectEvilandGood",
+  "kind": "法术",
+  "group": "一环",
+  "name": "侦测善恶",
+  "en": "Detect Evil and Good",
+  "page": 155,
+  "text": "持续时间：专注10分钟",
+  "level": 1,
+  "time": "动作",
+  "range": 0,
+  "classes": [
+   "牧师",
+   "圣武士"
+  ]
+ },
+ {
+  "id": "detect",
+  "kind": "法术",
+  "group": "一环",
+  "name": "侦测魔法",
+  "en": "Detect Magic",
+  "page": 155,
+  "text": "持续时间：专注10分钟",
+  "level": 1,
+  "time": "动作或仪式",
+  "range": 0,
+  "classes": [
+   "吟游诗人",
+   "牧师",
+   "德鲁伊",
+   "圣武士",
+   "游侠",
+   "术士",
+   "魔契师",
+   "法师"
+  ]
+ },
+ {
+  "id": "ph_detectPoisonandDisease",
+  "kind": "法术",
+  "group": "一环",
+  "name": "侦测毒性和疾病",
+  "en": "Detect Poison and Disease",
+  "page": 155,
+  "text": "持续时间：专注10分钟",
+  "level": 1,
+  "time": "动作或仪式",
+  "range": 0,
+  "classes": [
+   "牧师",
+   "德鲁伊",
+   "圣武士",
+   "游侠"
+  ]
+ },
+ {
+  "id": "ph_disguiseSelf",
+  "kind": "法术",
+  "group": "一环",
+  "name": "易容术",
+  "en": "Disguise Self",
+  "page": 155,
+  "text": "",
+  "level": 1,
+  "time": "动作",
+  "range": 0,
+  "classes": [
+   "吟游诗人",
+   "术士",
+   "法师"
+  ]
+ },
+ {
+  "id": "ph_dissonantWhispers",
+  "kind": "法术",
+  "group": "一环",
+  "name": "不谐低语",
+  "en": "Dissonant Whispers",
+  "page": 156,
+  "text": " 升环",
+  "level": 1,
+  "time": "动作",
+  "range": 12.0,
+  "classes": [
+   "吟游诗人"
+  ]
+ },
+ {
+  "id": "favor",
+  "kind": "法术",
+  "group": "一环",
+  "name": "神恩",
+  "en": "Divine Favor",
+  "page": 156,
+  "text": "",
+  "level": 1,
+  "time": "附赠动作",
+  "range": 0,
+  "classes": [
+   "圣武士"
+  ]
+ },
+ {
+  "id": "smite",
+  "kind": "法术",
+  "group": "一环",
+  "name": "至圣斩",
+  "en": "Divine Smite",
+  "page": 156,
+  "text": " 升环",
+  "level": 1,
+  "time": "附赠动作，当你使用近战武器或徒手打击命中一个生物后立即执行",
+  "range": 0,
+  "classes": [
+   "圣武士"
+  ]
+ },
+ {
+  "id": "ph_ensnaringStrike",
+  "kind": "法术",
+  "group": "一环",
+  "name": "捕获打击",
+  "en": "Ensnaring Strike",
+  "page": 156,
+  "text": "持续时间：专注 升环",
+  "level": 1,
+  "time": "附赠动作，在你用武器命中一个生物后立即可用",
+  "range": 0,
+  "classes": [
+   "游侠"
+  ]
+ },
+ {
+  "id": "ph_entangle",
+  "kind": "法术",
+  "group": "一环",
+  "name": "纠缠术",
+  "en": "Entangle",
+  "page": 156,
+  "text": "持续时间：专注",
+  "level": 1,
+  "time": "动作",
+  "range": 18.0,
+  "classes": [
+   "德鲁伊",
+   "游侠"
+  ]
+ },
+ {
+  "id": "ph_expeditiousRetreat",
+  "kind": "法术",
+  "group": "一环",
+  "name": "脚底抹油",
+  "en": "Expeditious Retreat",
+  "page": 156,
+  "text": "持续时间：专注10分钟",
+  "level": 1,
+  "time": "附赠动作",
+  "range": 0,
+  "classes": [
+   "术士",
+   "魔契师",
+   "法师"
+  ]
+ },
+ {
+  "id": "ph_faerieFire",
+  "kind": "法术",
+  "group": "一环",
+  "name": "妖火",
+  "en": "Faerie Fire",
+  "page": 156,
+  "text": "持续时间：专注",
+  "level": 1,
+  "time": "动作",
+  "range": 12.0,
+  "classes": [
+   "吟游诗人",
+   "德鲁伊"
+  ]
+ },
+ {
+  "id": "falseLife",
+  "kind": "法术",
+  "group": "一环",
+  "name": "虚假生命",
+  "en": "False Life",
+  "page": 156,
+  "text": " 升环",
+  "level": 1,
+  "time": "动作",
+  "range": 0,
+  "classes": [
+   "术士",
+   "法师"
+  ]
+ },
+ {
+  "id": "ph_featherFall",
+  "kind": "法术",
+  "group": "一环",
+  "name": "羽落术",
+  "en": "Feather Fall",
+  "page": 157,
+  "text": "",
+  "level": 1,
+  "time": "反应",
+  "range": 12.0,
+  "classes": [
+   "吟游诗人",
+   "术士",
+   "法师"
+  ]
+ },
+ {
+  "id": "ph_findFamiliar",
+  "kind": "法术",
+  "group": "一环",
+  "name": "寻获魔宠",
+  "en": "Find Familiar",
+  "page": 157,
+  "text": "",
+  "level": 1,
+  "time": "1小时或仪式",
+  "range": 2.0,
+  "classes": [
+   "法师"
+  ]
+ },
+ {
+  "id": "ph_fogCloud",
+  "kind": "法术",
+  "group": "一环",
+  "name": "云雾术",
+  "en": "Fog Cloud",
+  "page": 157,
+  "text": "持续时间：专注1小时 升环",
+  "level": 1,
+  "time": "动作",
+  "range": 24.0,
+  "classes": [
+   "德鲁伊",
+   "游侠",
+   "术士",
+   "法师"
+  ]
+ },
+ {
+  "id": "ph_goodberry",
+  "kind": "法术",
+  "group": "一环",
+  "name": "神莓术",
+  "en": "Goodberry",
+  "page": 157,
+  "text": "",
+  "level": 1,
+  "time": "动作",
+  "range": 0,
+  "classes": [
+   "德鲁伊",
+   "游侠"
+  ]
+ },
+ {
+  "id": "ph_grease",
+  "kind": "法术",
+  "group": "一环",
+  "name": "油腻术",
+  "en": "Grease",
+  "page": 157,
+  "text": "",
+  "level": 1,
+  "time": "动作",
+  "range": 12.0,
+  "classes": [
+   "术士",
+   "法师"
+  ]
+ },
+ {
+  "id": "ph_guidingBolt",
+  "kind": "法术",
+  "group": "一环",
+  "name": "光导箭",
+  "en": "Guiding Bolt",
+  "page": 157,
+  "text": " 升环",
+  "level": 1,
+  "time": "动作",
+  "range": 24.0,
+  "classes": [
+   "牧师"
+  ]
+ },
+ {
+  "id": "ph_hailofThorns",
+  "kind": "法术",
+  "group": "一环",
+  "name": "荆棘之雨",
+  "en": "Hail of Thorns",
+  "page": 158,
+  "text": " 升环",
+  "level": 1,
+  "time": "1附赠动作，在你使用远程武器命中一个生物时紧接可用",
+  "range": 0,
+  "classes": [
+   "游侠"
+  ]
+ },
+ {
+  "id": "word",
+  "kind": "法术",
+  "group": "一环",
+  "name": "治愈真言",
+  "en": "Healing Word",
+  "page": 158,
+  "text": " 升环",
+  "level": 1,
+  "time": "附赠动作",
+  "range": 12.0,
+  "classes": [
+   "吟游诗人",
+   "牧师",
+   "德鲁伊"
+  ]
+ },
+ {
+  "id": "ph_hellishRebuke",
+  "kind": "法术",
+  "group": "一环",
+  "name": "炼狱叱喝",
+  "en": "Hellish Rebuke",
+  "page": 158,
+  "text": " 升环",
+  "level": 1,
+  "time": "反应",
+  "range": 12.0,
+  "classes": [
+   "魔契师"
+  ]
+ },
+ {
+  "id": "ph_heroism",
+  "kind": "法术",
+  "group": "一环",
+  "name": "英雄气概",
+  "en": "Heroism",
+  "page": 158,
+  "text": "持续时间：专注 升环",
+  "level": 1,
+  "time": "动作",
+  "range": 1,
+  "classes": [
+   "吟游诗人",
+   "圣武士"
+  ]
+ },
+ {
+  "id": "ph_hex",
+  "kind": "法术",
+  "group": "一环",
+  "name": "脆弱诅咒",
+  "en": "Hex",
+  "page": 158,
+  "text": "持续时间：专注1小时 升环",
+  "level": 1,
+  "time": "附赠动作",
+  "range": 18.0,
+  "classes": [
+   "魔契师"
+  ]
+ },
+ {
+  "id": "ph_huntersMark",
+  "kind": "法术",
+  "group": "一环",
+  "name": "猎人印记",
+  "en": "Hunter's Mark",
+  "page": 158,
+  "text": "持续时间：专注1小时 升环",
+  "level": 1,
+  "time": "附赠动作",
+  "range": 18.0,
+  "classes": [
+   "游侠"
+  ]
+ },
+ {
+  "id": "ph_iceKnife",
+  "kind": "法术",
+  "group": "一环",
+  "name": "冰刃",
+  "en": "Ice Knife",
+  "page": 158,
+  "text": " 升环",
+  "level": 1,
+  "time": "动作",
+  "range": 12.0,
+  "classes": [
+   "德鲁伊",
+   "术士",
+   "法师"
+  ]
+ },
+ {
+  "id": "ph_identify",
+  "kind": "法术",
+  "group": "一环",
+  "name": "鉴定术",
+  "en": "Identify",
+  "page": 159,
+  "text": "",
+  "level": 1,
+  "time": "1分钟或仪式",
+  "range": 1,
+  "classes": [
+   "吟游诗人",
+   "法师"
+  ]
+ },
+ {
+  "id": "ph_illusoryScript",
+  "kind": "法术",
+  "group": "一环",
+  "name": "迷幻手稿",
+  "en": "Illusory Script",
+  "page": 159,
+  "text": "",
+  "level": 1,
+  "time": "1分钟或仪式",
+  "range": 1,
+  "classes": [
+   "吟游诗人",
+   "法师"
+  ]
+ },
+ {
+  "id": "ph_inflictWounds",
+  "kind": "法术",
+  "group": "一环",
+  "name": "致伤术",
+  "en": "Inflict Wounds",
+  "page": 159,
+  "text": " 升环",
+  "level": 1,
+  "time": "动作",
+  "range": 1,
+  "classes": [
+   "牧师"
+  ]
+ },
+ {
+  "id": "ph_jump",
+  "kind": "法术",
+  "group": "一环",
+  "name": "跳跃术",
+  "en": "Jump",
+  "page": 159,
+  "text": " 升环",
+  "level": 1,
+  "time": "附赠动作",
+  "range": 1,
+  "classes": [
+   "德鲁伊",
+   "游侠",
+   "术士",
+   "法师"
+  ]
+ },
+ {
+  "id": "stride",
+  "kind": "法术",
+  "group": "一环",
+  "name": "大步奔行",
+  "en": "Longstrider",
+  "page": 159,
+  "text": " 升环",
+  "level": 1,
+  "time": "动作",
+  "range": 1,
+  "classes": [
+   "吟游诗人",
+   "德鲁伊",
+   "游侠",
+   "法师"
+  ]
+ },
+ {
+  "id": "mageArmor",
+  "kind": "法术",
+  "group": "一环",
+  "name": "法师护甲",
+  "en": "Mage Armor",
+  "page": 159,
+  "text": "",
+  "level": 1,
+  "time": "动作",
+  "range": 1,
+  "classes": [
+   "术士",
+   "法师"
+  ]
+ },
+ {
+  "id": "missile",
+  "kind": "法术",
+  "group": "一环",
+  "name": "魔法飞弹",
+  "en": "Magic Missile",
+  "page": 159,
+  "text": " 升环",
+  "level": 1,
+  "time": "动作",
+  "range": 24.0,
+  "classes": [
+   "术士",
+   "法师"
+  ]
+ },
+ {
+  "id": "ph_protectionfromEvilandGood",
+  "kind": "法术",
+  "group": "一环",
+  "name": "防护善恶",
+  "en": "Protection from Evil and Good",
+  "page": 159,
+  "text": "持续时间：专注10分钟",
+  "level": 1,
+  "time": "动作",
+  "range": 1,
+  "classes": [
+   "牧师",
+   "德鲁伊",
+   "圣武士",
+   "魔契师",
+   "法师"
+  ]
+ },
+ {
+  "id": "ph_purifyFoodandDrink",
+  "kind": "法术",
+  "group": "一环",
+  "name": "净化饮食",
+  "en": "Purify Food and Drink",
+  "page": 160,
+  "text": "",
+  "level": 1,
+  "time": "动作或仪式",
+  "range": 2.0,
+  "classes": [
+   "牧师",
+   "德鲁伊",
+   "圣武士"
+  ]
+ },
+ {
+  "id": "ph_rayofSickness",
+  "kind": "法术",
+  "group": "一环",
+  "name": "致病射线",
+  "en": "Ray of Sickness",
+  "page": 160,
+  "text": " 升环",
+  "level": 1,
+  "time": "动作",
+  "range": 12.0,
+  "classes": [
+   "术士",
+   "法师"
+  ]
+ },
+ {
+  "id": "ph_sanctuary",
+  "kind": "法术",
+  "group": "一环",
+  "name": "庇护术",
+  "en": "Sanctuary",
+  "page": 160,
+  "text": "",
+  "level": 1,
+  "time": "附赠动作",
+  "range": 6.0,
+  "classes": [
+   "牧师"
+  ]
+ },
+ {
+  "id": "ph_searingSmite",
+  "kind": "法术",
+  "group": "一环",
+  "name": "炽焰斩",
+  "en": "Searing Smite",
+  "page": 160,
+  "text": " 升环",
+  "level": 1,
+  "time": "附赠动作，当你使用近战武器或徒手打击命中一个生物后立即执行",
+  "range": 0,
+  "classes": [
+   "圣武士"
+  ]
+ },
+ {
+  "id": "shieldSpell",
+  "kind": "法术",
+  "group": "一环",
+  "name": "护盾术",
+  "en": "Shield",
+  "page": 160,
+  "text": "",
+  "level": 1,
+  "time": "反应",
+  "range": 0,
+  "classes": [
+   "术士",
+   "法师"
+  ]
+ },
+ {
+  "id": "faith",
+  "kind": "法术",
+  "group": "一环",
+  "name": "虔诚护盾",
+  "en": "Shield of Faith",
+  "page": 160,
+  "text": "持续时间：专注10分钟",
+  "level": 1,
+  "time": "附赠动作",
+  "range": 12.0,
+  "classes": [
+   "牧师",
+   "圣武士"
+  ]
+ },
+ {
+  "id": "ph_silentImage",
+  "kind": "法术",
+  "group": "一环",
+  "name": "无声幻影",
+  "en": "Silent Image",
+  "page": 160,
+  "text": "持续时间：专注10分钟",
+  "level": 1,
+  "time": "动作",
+  "range": 12.0,
+  "classes": [
+   "吟游诗人",
+   "术士",
+   "法师"
+  ]
+ },
+ {
+  "id": "ph_sleep",
+  "kind": "法术",
+  "group": "一环",
+  "name": "睡眠术",
+  "en": "Sleep",
+  "page": 161,
+  "text": "持续时间：专注",
+  "level": 1,
+  "time": "动作",
+  "range": 12.0,
+  "classes": [
+   "吟游诗人",
+   "术士",
+   "法师"
+  ]
+ },
+ {
+  "id": "animals",
+  "kind": "法术",
+  "group": "一环",
+  "name": "动物交谈",
+  "en": "Speak with Animals",
+  "page": 161,
+  "text": "",
+  "level": 1,
+  "time": "动作或仪式",
+  "range": 0,
+  "classes": [
+   "吟游诗人",
+   "德鲁伊",
+   "游侠",
+   "魔契师"
+  ]
+ },
+ {
+  "id": "ph_tashasHideousLaughter",
+  "kind": "法术",
+  "group": "一环",
+  "name": "塔莎狂笑术",
+  "en": "Tasha's Hideous Laughter",
+  "page": 161,
+  "text": "持续时间：专注 升环",
+  "level": 1,
+  "time": "动作",
+  "range": 6.0,
+  "classes": [
+   "吟游诗人",
+   "魔契师",
+   "法师"
+  ]
+ },
+ {
+  "id": "ph_tensersFloatingDisk",
+  "kind": "法术",
+  "group": "一环",
+  "name": "谭森浮碟术",
+  "en": "Tenser's Floating Disk",
+  "page": 161,
+  "text": "",
+  "level": 1,
+  "time": "动作或仪式",
+  "range": 6.0,
+  "classes": [
+   "法师"
+  ]
+ },
+ {
+  "id": "ph_thunderousSmite",
+  "kind": "法术",
+  "group": "一环",
+  "name": "雷鸣斩",
+  "en": "Thunderous Smite",
+  "page": 161,
+  "text": " 升环",
+  "level": 1,
+  "time": "附赠动作，当你使用近战武器或徒手打击命中一个生物后立即执行",
+  "range": 0,
+  "classes": [
+   "圣武士"
+  ]
+ },
+ {
+  "id": "ph_thunderwave",
+  "kind": "法术",
+  "group": "一环",
+  "name": "雷鸣波",
+  "en": "Thunderwave",
+  "page": 161,
+  "text": " 升环",
+  "level": 1,
+  "time": "动作",
+  "range": 0,
+  "classes": [
+   "吟游诗人",
+   "德鲁伊",
+   "术士",
+   "法师"
+  ]
+ },
+ {
+  "id": "ph_unseenServant",
+  "kind": "法术",
+  "group": "一环",
+  "name": "隐形仆役",
+  "en": "Unseen Servant",
+  "page": 162,
+  "text": "",
+  "level": 1,
+  "time": "动作或仪式",
+  "range": 12.0,
+  "classes": [
+   "吟游诗人",
+   "魔契师",
+   "法师"
+  ]
+ },
+ {
+  "id": "ph_witchBolt",
+  "kind": "法术",
+  "group": "一环",
+  "name": "巫术箭",
+  "en": "Witch Bolt",
+  "page": 162,
+  "text": "持续时间：专注 升环",
+  "level": 1,
+  "time": "动作",
+  "range": 12.0,
+  "classes": [
+   "术士",
+   "魔契师",
+   "法师"
+  ]
+ },
+ {
+  "id": "ph_wrathfulSmite",
+  "kind": "法术",
+  "group": "一环",
+  "name": "激愤斩",
+  "en": "Wrathful Smite",
+  "page": 162,
+  "text": " 升环",
+  "level": 1,
+  "time": "附赠动作，当你使用近战武器或徒手打击命中一个生物后立即执行",
+  "range": 0,
+  "classes": [
+   "圣武士"
+  ]
+ },
+ {
+  "id": "ph_carefulSpell",
+  "kind": "职业选项",
+  "group": "超魔法",
+  "name": "谨慎法术",
+  "en": "Careful Spell",
+  "page": 88,
+  "text": "",
+  "tier": 2
+ },
+ {
+  "id": "ph_distantSpell",
+  "kind": "职业选项",
+  "group": "超魔法",
+  "name": "远程法术",
+  "en": "Distant Spell",
+  "page": 88,
+  "text": "",
+  "tier": 2
+ },
+ {
+  "id": "ph_empoweredSpell",
+  "kind": "职业选项",
+  "group": "超魔法",
+  "name": "强效法术",
+  "en": "Empowered Spell",
+  "page": 88,
+  "text": "",
+  "tier": 2
+ },
+ {
+  "id": "ph_extendedSpell",
+  "kind": "职业选项",
+  "group": "超魔法",
+  "name": "延效法术",
+  "en": "Extended Spell",
+  "page": 88,
+  "text": "",
+  "tier": 2
+ },
+ {
+  "id": "ph_heightenedSpell",
+  "kind": "职业选项",
+  "group": "超魔法",
+  "name": "升阶法术",
+  "en": "Heightened Spell",
+  "page": 88,
+  "text": "",
+  "tier": 2
+ },
+ {
+  "id": "ph_quickenedSpell",
+  "kind": "职业选项",
+  "group": "超魔法",
+  "name": "瞬发法术",
+  "en": "Quickened Spell",
+  "page": 88,
+  "text": "",
+  "tier": 2
+ },
+ {
+  "id": "ph_seekingSpell",
+  "kind": "职业选项",
+  "group": "超魔法",
+  "name": "追踪法术",
+  "en": "Seeking Spell",
+  "page": 88,
+  "text": "",
+  "tier": 2
+ },
+ {
+  "id": "ph_subtleSpell",
+  "kind": "职业选项",
+  "group": "超魔法",
+  "name": "精妙法术",
+  "en": "Subtle Spell",
+  "page": 88,
+  "text": "",
+  "tier": 2
+ },
+ {
+  "id": "ph_transmutedSpell",
+  "kind": "职业选项",
+  "group": "超魔法",
+  "name": "转化法术",
+  "en": "Transmuted Spell",
+  "page": 88,
+  "text": "",
+  "tier": 2
+ },
+ {
+  "id": "ph_twinnedSpell",
+  "kind": "职业选项",
+  "group": "超魔法",
+  "name": "孪生法术",
+  "en": "Twinned Spell",
+  "page": 88,
+  "text": " 升环",
+  "tier": 2
+ },
+ {
+  "id": "ph_armorofShadows",
+  "kind": "职业选项",
+  "group": "魔能祈唤",
+  "name": "幽影护甲",
+  "en": "Armor of Shadows",
+  "page": 97,
+  "text": "",
+  "tier": 1
+ },
+ {
+  "id": "ph_eldritchMind",
+  "kind": "职业选项",
+  "group": "魔能祈唤",
+  "name": "魔能意志",
+  "en": "Eldritch Mind",
+  "page": 97,
+  "text": "",
+  "tier": 1
+ },
+ {
+  "id": "ph_pactoftheBlade",
+  "kind": "职业选项",
+  "group": "魔能祈唤",
+  "name": "刃之魔契",
+  "en": "Pact of the Blade",
+  "page": 97,
+  "text": "",
+  "tier": 1
+ },
+ {
+  "id": "ph_pactoftheChain",
+  "kind": "职业选项",
+  "group": "魔能祈唤",
+  "name": "链之魔契",
+  "en": "Pact of the Chain",
+  "page": 97,
+  "text": "",
+  "tier": 1
+ },
+ {
+  "id": "ph_pactoftheTome",
+  "kind": "职业选项",
+  "group": "魔能祈唤",
+  "name": "书之魔契",
+  "en": "Pact of the Tome",
+  "page": 97,
+  "text": "",
+  "tier": 1
+ },
+ {
+  "id": "ph_agonizingBlast",
+  "kind": "职业选项",
+  "group": "魔能祈唤",
+  "name": "苦痛魔爆",
+  "en": "Agonizing Blast",
+  "page": 97,
+  "text": "",
+  "tier": 2
+ },
+ {
+  "id": "ph_devilsSight",
+  "kind": "职业选项",
+  "group": "魔能祈唤",
+  "name": "魔鬼视界",
+  "en": "Devil's Sight",
+  "page": 97,
+  "text": "",
+  "tier": 2
+ },
+ {
+  "id": "ph_eldritchSpear",
+  "kind": "职业选项",
+  "group": "魔能祈唤",
+  "name": "魔能长枪",
+  "en": "Eldritch Spear",
+  "page": 97,
+  "text": "",
+  "tier": 2
+ },
+ {
+  "id": "ph_fiendishVigor",
+  "kind": "职业选项",
+  "group": "魔能祈唤",
+  "name": "邪魔活力",
+  "en": "Fiendish Vigor",
+  "page": 97,
+  "text": "",
+  "tier": 2
+ },
+ {
+  "id": "ph_lessonsoftheFirstOnes",
+  "kind": "职业选项",
+  "group": "魔能祈唤",
+  "name": "原初之一的教习",
+  "en": "Lessons of the First Ones",
+  "page": 97,
+  "text": "",
+  "tier": 2
+ },
+ {
+  "id": "ph_maskofManyFaces",
+  "kind": "职业选项",
+  "group": "魔能祈唤",
+  "name": "千面之颜",
+  "en": "Mask of Many Faces",
+  "page": 97,
+  "text": "",
+  "tier": 2
+ },
+ {
+  "id": "ph_mistyVisions",
+  "kind": "职业选项",
+  "group": "魔能祈唤",
+  "name": "幻象迷踪",
+  "en": "Misty Visions",
+  "page": 97,
+  "text": "",
+  "tier": 2
+ },
+ {
+  "id": "ph_otherworldlyLeap",
+  "kind": "职业选项",
+  "group": "魔能祈唤",
+  "name": "超凡跳跃",
+  "en": "Otherworldly Leap",
+  "page": 97,
+  "text": "",
+  "tier": 2
+ },
+ {
+  "id": "ph_repellingBlast",
+  "kind": "职业选项",
+  "group": "魔能祈唤",
+  "name": "斥力魔爆",
+  "en": "Repelling Blast",
+  "page": 97,
+  "text": "",
+  "tier": 2
+ },
+ {
+  "id": "ph_archery",
+  "kind": "职业选项",
+  "group": "战斗风格",
+  "name": "箭术",
+  "en": "Archery",
+  "page": 127,
+  "text": "",
+  "tier": 1
+ },
+ {
+  "id": "ph_blindFighting",
+  "kind": "职业选项",
+  "group": "战斗风格",
+  "name": "盲斗",
+  "en": "Blind Fighting",
+  "page": 127,
+  "text": "",
+  "tier": 1
+ },
+ {
+  "id": "ph_defense",
+  "kind": "职业选项",
+  "group": "战斗风格",
+  "name": "防御",
+  "en": "Defense",
+  "page": 127,
+  "text": "",
+  "tier": 1
+ },
+ {
+  "id": "ph_dueling",
+  "kind": "职业选项",
+  "group": "战斗风格",
+  "name": "对决",
+  "en": "Dueling",
+  "page": 127,
+  "text": "",
+  "tier": 1
+ },
+ {
+  "id": "ph_greatWeaponFighting",
+  "kind": "职业选项",
+  "group": "战斗风格",
+  "name": "巨武器战斗",
+  "en": "Great Weapon Fighting",
+  "page": 127,
+  "text": "",
+  "tier": 1
+ },
+ {
+  "id": "ph_interception",
+  "kind": "职业选项",
+  "group": "战斗风格",
+  "name": "拦截",
+  "en": "Interception",
+  "page": 127,
+  "text": "",
+  "tier": 1
+ },
+ {
+  "id": "ph_protection",
+  "kind": "职业选项",
+  "group": "战斗风格",
+  "name": "守护",
+  "en": "Protection",
+  "page": 127,
+  "text": "",
+  "tier": 1
+ },
+ {
+  "id": "ph_thrownWeaponFighting",
+  "kind": "职业选项",
+  "group": "战斗风格",
+  "name": "投掷武器战斗",
+  "en": "Thrown Weapon Fighting",
+  "page": 127,
+  "text": "",
+  "tier": 1
+ },
+ {
+  "id": "ph_twoWeaponFighting",
+  "kind": "职业选项",
+  "group": "战斗风格",
+  "name": "双武器战斗",
+  "en": "Two-Weapon Fighting",
+  "page": 127,
+  "text": "",
+  "tier": 1
+ },
+ {
+  "id": "ph_unarmedFighting",
+  "kind": "职业选项",
+  "group": "战斗风格",
+  "name": "徒手战斗",
+  "en": "Unarmed Fighting",
+  "page": 127,
+  "text": "",
+  "tier": 1
+ }
+]

@@ -1,0 +1,13 @@
+/* Generated from local KBM pages by tools/native_ui.py */
+:root{--HotbarSlotSize:88px;--DeckWidth:1498.0px;--ClassIconSize:160px;--HotbarAttackSlotSize:80px;}
+footer.native{display:grid;grid-template-columns:1fr auto 1fr;bottom:12px;left:0px}
+.native .leftWing{bottom:16px;left:0px}
+.native .rightWing{bottom:16px;left:0px}
+.native .classKey{width:160px;height:160px;bottom:51px;left:0px}
+.native .medal{width:246px;height:246px;bottom:31px;left:174px}
+.native .deckPad{width:1498.0px;padding:26px 36px 16px 52px}
+.native .wheel{bottom:13px;right:154px}
+.native .end{bottom:42px;right:183px}
+.native .bar_body::before{border-image:url("./ui/bar_body.png") 100 100 100 100 fill / 1 stretch;border-width:100px 100px 100px 100px;}
+.native .bar_resources::before{border-image:url("./ui/bar_resources.png") 0 104 0 104 fill / 1 stretch;border-width:0px 104px 0px 104px;}
+.native .bar_bottom::before{border-image:url("./ui/bar_bottom.png") 0 170 0 170 fill / 1 stretch;border-width:0px 170px 0px 170px;}
